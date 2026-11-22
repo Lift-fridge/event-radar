@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T00:00:00+09:00",
+  "generated_at": "2026-11-22T00:00:00+09:00",
   "data_kind": "official_unverified_schedule_leads",
   "message": "公式ページから取得した予定候補ですが、検証完了まで確定イベント一覧には掲載しません。",
   "source_count": 4,
@@ -98,28 +98,6 @@
         "cancellation_status": "pending"
       },
       "reason": "JFA公式予定。試合日程・開催場所は取得済みだが、日本での放送・配信と中止・延期状況を確認するまで掲載しない。"
-    },
-    {
-      "id": "naoj-04fdc84f911039ae",
-      "name": "水星が西方最大離角",
-      "category": "天文・自然",
-      "date": "2026-11-21",
-      "end": "2026-11-21",
-      "time": null,
-      "place": "東京の星空（国立天文台公式ページ）",
-      "access": "水星が西方最大離角",
-      "official_url": "https://www.nao.ac.jp/astro/sky/2026/11.html",
-      "source_page_url": "https://www.nao.ac.jp/astro/sky/2026/11.html",
-      "source_type": "国立天文台ほしぞら情報",
-      "source_checked_on": null,
-      "status": "要確認",
-      "publishable": false,
-      "verification": {
-        "status": "unverified",
-        "observation_condition_in_japan": null,
-        "cancellation_status": "not_applicable"
-      },
-      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
     },
     {
       "id": "naoj-5ae3b920d734ce38",
