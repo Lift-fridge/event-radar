@@ -1,18 +1,18 @@
 {
   "data_kind": "unverified_official_japanese_film_release_candidates",
-  "generated_at": "2026-11-26T17:15:03+09:00",
+  "generated_at": "2026-11-27T17:29:34+09:00",
   "source_reports": [
     {
       "source": "東宝",
       "url": "https://www.toho.co.jp/movie/lineup/",
-      "status": "ok",
-      "extracted_count": 14
+      "status": "parse_error",
+      "extracted_count": 0
     },
     {
       "source": "ワーナー・ブラザース",
       "url": "https://www.warnerbros.co.jp/movie/",
       "status": "ok",
-      "extracted_count": 5
+      "extracted_count": 4
     }
   ],
   "items": [
