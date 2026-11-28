@@ -1,6 +1,6 @@
 {
   "data_kind": "unverified_official_japanese_film_release_candidates",
-  "generated_at": "2026-11-27T17:29:34+09:00",
+  "generated_at": "2026-11-28T16:46:54+09:00",
   "source_reports": [
     {
       "source": "東宝",
@@ -16,27 +16,6 @@
     }
   ],
   "items": [
-    {
-      "id": "film-73bf050edac79d1547",
-      "name": "君の話",
-      "category": "映画",
-      "date": "2026-11-27",
-      "end": "2026-11-27",
-      "time": null,
-      "place": "日本国内の劇場（上映館未確認）",
-      "access": "上映館・時刻・チケットは未確認",
-      "official_url": "https://www.warnerbros.co.jp/movie/",
-      "source_page_url": "https://www.warnerbros.co.jp/movie/",
-      "source_type": "ワーナー・ブラザース公式映画公開予定",
-      "status": "要確認",
-      "publishable": false,
-      "verification": {
-        "status": "unverified",
-        "japan_theatrical_release_date": "official_lineup_candidate",
-        "showtimes": null,
-        "editorial_importance": null
-      }
-    },
     {
       "id": "film-34788de88071d97bbb",
       "name": "VIVANT",

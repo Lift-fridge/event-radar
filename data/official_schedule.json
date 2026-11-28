@@ -1,26 +1,9 @@
 {
   "data_kind": "official_calendar_curated_and_autoverified_dates",
-  "as_of_jst": "2026-11-27",
+  "as_of_jst": "2026-11-28",
   "horizon_days": 60,
   "note": "手動確認済み予定に加え、国立天文台から極大日だけを機械確認した流星群を表示。観測の見頃・天候は未確認で、公式情報の再確認が必要です。日本での視聴が未確認のスポーツは非掲載。",
   "events": [
-    {
-      "id": "film-practicalmagic2-20261127",
-      "name": "『プラクティカル・マジック／魔女たちの秘密』公開",
-      "category": "映画",
-      "date": "2026-11-27",
-      "end": "2026-11-27",
-      "time": "上映時刻は劇場ごとに異なります",
-      "place": "日本国内の上映館（劇場は公式情報で確認）",
-      "access": "国内劇場公開予定。上映館・上映時刻・チケットは公式サイトで確認してください",
-      "why": "サンドラ・ブロックとニコール・キッドマンが出演する、魔女の姉妹を描く映画の新作。",
-      "trivia": "姉妹の絆を軸にしたファンタジー作品です。",
-      "url": "https://practicalmagic2-movie.jp/news/",
-      "source_type": "ワーナー・ブラザース配給作品公式情報",
-      "access_scope": "国内映画公開予定",
-      "source_checked_on": "2026-11-14",
-      "editorial_status": "manual_official_checked"
-    },
     {
       "id": "naoj-geminids-20261214",
       "name": "ふたご座流星群が極大",
