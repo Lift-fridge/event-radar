@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:00:00+09:00",
+  "generated_at": "2026-12-02T00:00:00+09:00",
   "data_kind": "official_unverified_schedule_leads",
   "message": "公式ページから取得した予定候補ですが、検証完了まで確定イベント一覧には掲載しません。",
   "source_count": 4,
@@ -20,15 +20,15 @@
     },
     {
       "status": "ok",
-      "extracted_count": 7,
+      "extracted_count": 4,
       "source": "NAOJ",
-      "url": "https://www.nao.ac.jp/astro/sky/2026/11.html"
+      "url": "https://www.nao.ac.jp/astro/sky/2026/12.html"
     },
     {
       "status": "ok",
       "extracted_count": 4,
       "source": "NAOJ",
-      "url": "https://www.nao.ac.jp/astro/sky/2026/12.html"
+      "url": "https://www.nao.ac.jp/astro/sky/2027/01.html"
     }
   ],
   "has_parse_errors": false,
@@ -154,6 +154,94 @@
       "access": "海王星が留 / 木星が留",
       "official_url": "https://www.nao.ac.jp/astro/sky/2026/12.html",
       "source_page_url": "https://www.nao.ac.jp/astro/sky/2026/12.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-7178e14617ab9700",
+      "name": "水星が外合",
+      "category": "天文・自然",
+      "date": "2027-01-02",
+      "end": "2027-01-02",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "水星が外合",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-f4e159ba5a90791b",
+      "name": "金星が西方最大離角",
+      "category": "天文・自然",
+      "date": "2027-01-04",
+      "end": "2027-01-04",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "金星が西方最大離角 / 12時頃、しぶんぎ座流星群が極大（見頃は4日未明。1時間に15～20個程度。月の条件は良い。流星数は当たり外れが大きい）",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-7757405313368dfc",
+      "name": "しぶんぎ座流星群が極大",
+      "category": "天文・自然",
+      "date": "2027-01-04",
+      "end": "2027-01-04",
+      "time": "12時頃",
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "金星が西方最大離角 / 12時頃、しぶんぎ座流星群が極大（見頃は4日未明。1時間に15～20個程度。月の条件は良い。流星数は当たり外れが大きい）",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-a3ec8f8618380ed1",
+      "name": "火星が留",
+      "category": "天文・自然",
+      "date": "2027-01-12",
+      "end": "2027-01-12",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "火星が留",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
       "source_type": "国立天文台ほしぞら情報",
       "source_checked_on": null,
       "status": "要確認",
