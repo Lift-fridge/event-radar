@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:02:59+00:00",
+  "updated_at": "2026-12-02T21:37:07+00:00",
   "data_kind": "classified_unverified_news_leads",
   "message": "記事の公開日はイベント開催日ではありません。開催日時と日本での視聴・参加方法を公式情報で確認するまで、確定イベント一覧には掲載しません。",
   "successful_sources": 7,
@@ -15,22 +15,22 @@
     }
   ],
   "classification_counts": {
-    "推薦候補": 0,
-    "要確認": 29,
-    "対象外": 8
+    "推薦候補": 1,
+    "要確認": 24,
+    "対象外": 11
   },
   "items": [
     {
-      "id": "a9b79b03a65750e7996e",
+      "id": "3268dcb4c9973e92a070",
       "source": "SPICE",
-      "title": "中山秀征のクリスマスディナーショー、夜公演完売につき昼公演も追加開催決定",
-      "url": "https://spice.eplus.jp/articles/350873",
-      "article_published_at": "2026-12-01T13:00:00+00:00",
+      "title": "ZAZEN BOYS×kanekoayanoのツーマン『PLAY VOL.174』がSpotify O-EASTで開催へ　向井秀徳とカネコアヤノが約8年ぶりバンド共演",
+      "url": "https://spice.eplus.jp/articles/350872",
+      "article_published_at": "2026-12-02T13:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "b99daac225a54050",
+      "event_group_key": "0eca8eb3577407b6",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -43,48 +43,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350873"
+        "https://spice.eplus.jp/articles/350872"
       ],
       "article_count": 1
     },
     {
-      "id": "86801753f6260a53288d",
+      "id": "cffb0792e6516197a485",
       "source": "Yahoo!エンタメ",
-      "title": "Reichi待望の1stアルバム「0から1」配信、ANARCHYやNatchan Montanaら参加(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/e9dc5e63bb8967107d4d099dba726e2632865606?source=rss",
-      "article_published_at": "2026-12-01T15:00:37+00:00",
+      "title": "仲里依紗がアンガーマネジメント教官に、ムロツヨシと新ドラマ「アンガー0」で共演(映画ナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/68a7c492f84e32f9553a480f2860f27e75998529?source=rss",
+      "article_published_at": "2026-12-02T21:30:11+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "948a7a12cdb30484",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/e9dc5e63bb8967107d4d099dba726e2632865606?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "df95006b5f29ecce1b7f",
-      "source": "Yahoo!スポーツ",
-      "title": "【ラグビー】スピアーズの木田晴斗が信じる、自分だけのワールドカップへの道。(ラグビーリパブリック（ラグビーマガジン）)",
-      "url": "https://news.yahoo.co.jp/articles/ae1aa5c0b456eb6affba0ac08c61c7520f06e6a3?source=rss",
-      "article_published_at": "2026-12-01T15:48:07+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "2394f9f641d4784c",
+      "event_group_key": "7ca46bbde5d0705d",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -97,7 +70,169 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/ae1aa5c0b456eb6affba0ac08c61c7520f06e6a3?source=rss"
+        "https://news.yahoo.co.jp/articles/68a7c492f84e32f9553a480f2860f27e75998529?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "39d61d96592a20efc721",
+      "source": "Yahoo!スポーツ",
+      "title": "リヴァプールが後半ATの劇的ゴールでサンダーランド撃破！ 途中出場のバルコラが決勝弾、リーグ戦2試合ぶりの白星(フットボールチャンネル)",
+      "url": "https://news.yahoo.co.jp/articles/401b19b2f0f9d54f5090bed234fc1280ca83ee43?source=rss",
+      "article_published_at": "2026-12-02T21:32:38+00:00",
+      "event_date": null,
+      "status": "推薦候補",
+      "classification_reason": "主要イベントまたは幅広い関心が見込める題材を含むため",
+      "confirmed": false,
+      "event_group_key": "576c09aa8c098d92",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/401b19b2f0f9d54f5090bed234fc1280ca83ee43?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "2c8e94d6c53a3ee62a6e",
+      "source": "AstroArts",
+      "title": "星ナビ1月号は「星空ハンドブック2027」と「星のゆく年くる年」",
+      "url": "https://www.astroarts.co.jp/article/hl/a/14794_hoshinavi",
+      "article_published_at": "2026-12-02T09:59:14+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
+      "confirmed": false,
+      "event_group_key": "6a032647e63564a4",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://www.astroarts.co.jp/article/hl/a/14794_hoshinavi"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "943d3033fab8ea76c6aa",
+      "source": "NHK科学・文化",
+      "title": "小惑星の砂から生命に不可欠なリンの化合物を検出",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334",
+      "article_published_at": "2026-12-02T16:01:26+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
+      "confirmed": false,
+      "event_group_key": "ff8176775a9a4812",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261202de85334"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "7839a9c2937d2cbdfbe7",
+      "source": "SPICE",
+      "title": "三代目尾上辰之助の襲名披露に話題作「木挽町のあだ討ち」もーー『當る未歳 吉例顔見世興行 東西合同大歌舞伎』開幕レポート到着",
+      "url": "https://spice.eplus.jp/articles/350890",
+      "article_published_at": "2026-12-02T11:00:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "94388733842405b8",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/350890"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "1d511b7490d0ab33c186",
+      "source": "Yahoo!エンタメ",
+      "title": "仲里依紗が“2サス”マニアのエリート警察官に！　ムロツヨシ主演ドラマ『アンガー0』に出演決定(クランクイン！)",
+      "url": "https://news.yahoo.co.jp/articles/9e2206fd51d93749e0dd915adc6a097bb9fbf542?source=rss",
+      "article_published_at": "2026-12-02T21:30:00+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
+      "confirmed": false,
+      "event_group_key": "2273cea06421f95e",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/9e2206fd51d93749e0dd915adc6a097bb9fbf542?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "4116c9a62a68d56ca8cc",
+      "source": "Yahoo!スポーツ",
+      "title": "選ばれし30人の頂上決戦！ 「JTカップ」初出場の新鋭3名が描く下克上と夢の舞台【国内男子ツアー】(みんなのゴルフダイジェスト)",
+      "url": "https://news.yahoo.co.jp/articles/9e5d455eb1e337a9ccd348dfae2b08c7d06a5e70?source=rss",
+      "article_published_at": "2026-12-02T21:30:53+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "de086518901cb798",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/9e5d455eb1e337a9ccd348dfae2b08c7d06a5e70?source=rss"
       ],
       "article_count": 1
     },
@@ -129,43 +264,16 @@
       "article_count": 1
     },
     {
-      "id": "f77383f3fdf71acec7f1",
-      "source": "NHK科学・文化",
-      "title": "2029年大河ドラマは「三成のうた」 主演は神木隆之介さん",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261125de81004",
-      "article_published_at": "2026-11-25T11:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "イベント開催を示す情報が不足しているため",
-      "confirmed": false,
-      "event_group_key": "c41a8c6fcd7ed49e",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261125de81004"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "b4a189758f6d5cf1222a",
+      "id": "e66dc608fed760e6c306",
       "source": "SPICE",
-      "title": "Survive Said The Prophet × KNOSIS、47都道府県・全50公演を巡る共同主催ツアー『日蝕四十七都道府県巡演』開催決定",
-      "url": "https://spice.eplus.jp/articles/350868",
-      "article_published_at": "2026-12-01T11:00:00+00:00",
+      "title": "飾らないリアルなリリックに高いラップスキルを持つReichi、渋谷WWWにて1stワンマンライブ開催決定",
+      "url": "https://spice.eplus.jp/articles/350902",
+      "article_published_at": "2026-12-02T11:00:00+00:00",
       "event_date": null,
       "status": "対象外",
       "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "3d45a8e9bcd09a08",
+      "event_group_key": "ca40d635343f67ff",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -178,23 +286,50 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350868"
+        "https://spice.eplus.jp/articles/350902"
       ],
       "article_count": 1
     },
     {
-      "id": "891af2ddce34f0fbf227",
+      "id": "decb06091ea30e755dee",
       "source": "Yahoo!エンタメ",
-      "title": "ラッパーNagatomiが新作「NAGATOMI; PART ONE」配信、jellyyとYoung Rich Kokiが参加(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/ddb27f8893ae926eefaeb0f21b78d390e9a9309c?source=rss",
-      "article_published_at": "2026-12-01T15:00:20+00:00",
+      "title": "仲里依紗、ムロツヨシと新コンビ結成！黒岩勉脚本ドラマ「アンガー0」で2時間サスペンスをこよなく愛するアンガーマネジメント教官役に(映画.com)",
+      "url": "https://news.yahoo.co.jp/articles/113831332d1256cbe5321eb38bbe81fc32a6d5f1?source=rss",
+      "article_published_at": "2026-12-02T21:30:00+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
+      "confirmed": false,
+      "event_group_key": "6735409ccf8644ab",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/113831332d1256cbe5321eb38bbe81fc32a6d5f1?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "cddd5bfaf3d35f6fcdcb",
+      "source": "Yahoo!スポーツ",
+      "title": "【ONE】大会欠場の日本人ファイター、11回目の尿比重テスト後に救急搬送　「水を飲み続けた結果」“水中毒”と診断(ENCOUNT)",
+      "url": "https://news.yahoo.co.jp/articles/e93fdab81e1c8acdfc2111808f6b43a2f936b8be?source=rss",
+      "article_published_at": "2026-12-02T21:30:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "b0e1f0ac5a9c2fab",
+      "event_group_key": "dff3833ad780a414",
       "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -205,34 +340,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/ddb27f8893ae926eefaeb0f21b78d390e9a9309c?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "cce1cbe430fc3a4fc07a",
-      "source": "Yahoo!スポーツ",
-      "title": "ゴールを見ないでシュート！？ U-17日本代表、髙木瑛人の3点目がエグい。韓国を地獄に落とした衝撃の一発(フットボールチャンネル)",
-      "url": "https://news.yahoo.co.jp/articles/50e478f23124c24a958f5ad7e66519a3eede6438?source=rss",
-      "article_published_at": "2026-12-01T15:44:27+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "3bc2220c83f84be3",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/50e478f23124c24a958f5ad7e66519a3eede6438?source=rss"
+        "https://news.yahoo.co.jp/articles/e93fdab81e1c8acdfc2111808f6b43a2f936b8be?source=rss"
       ],
       "article_count": 1
     },
@@ -264,16 +372,16 @@
       "article_count": 1
     },
     {
-      "id": "1c5cf78737d54a7449e1",
+      "id": "fc9e4ca995f65b598be9",
       "source": "SPICE",
-      "title": "UNFORM＋（アンフォームプラス）の旗揚げ公演『ナポレオン・ギャンビット』の上演が27年に決定",
-      "url": "https://spice.eplus.jp/articles/350860",
-      "article_published_at": "2026-12-01T10:00:00+00:00",
+      "title": "GUMMY、正式始動日の初ワンマン『グミ』かあ「無色サーカス」ライブ映像を公開",
+      "url": "https://spice.eplus.jp/articles/350891",
+      "article_published_at": "2026-12-02T11:00:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "d9d59b2aa2fb9b74",
+      "event_group_key": "b2fe3024a20b8d90",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -286,23 +394,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350860"
+        "https://spice.eplus.jp/articles/350891"
       ],
       "article_count": 1
     },
     {
-      "id": "e643e3e1e513db2bb0ce",
-      "source": "Yahoo!スポーツ",
-      "title": "【U17W杯】日本が１次リーグ全勝の韓国を下して16強進出　横浜FCの斎藤翔が今大会４点目(日刊スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/f203fab70f569c22d70bea0cc2a2156dd166ec33?source=rss",
-      "article_published_at": "2026-12-01T15:32:15+00:00",
+      "id": "b7f0c825c8306b19da0c",
+      "source": "Yahoo!エンタメ",
+      "title": "新ドラマ『アンガー0』ムロツヨシ×仲里依紗が“新タッグ”結成「初めてじゃない感じがしています！」(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/c4f73840af76bc9a93c06039d1283a5152949d89?source=rss",
+      "article_published_at": "2026-12-02T21:30:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "7bb198aee730674a",
+      "event_group_key": "511b0bd6d3924256",
       "priority": "一般",
-      "participation_scope": "関東現地候補",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -313,7 +421,34 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/f203fab70f569c22d70bea0cc2a2156dd166ec33?source=rss"
+        "https://news.yahoo.co.jp/articles/c4f73840af76bc9a93c06039d1283a5152949d89?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "dc1714323a1a13f2fcbc",
+      "source": "Yahoo!スポーツ",
+      "title": "相手DFより後ろにいたのに…日本代表FWの1人カウンターが速すぎる！ 圧巻の独走弾に「1人ロングカウンター炸裂」「三笘ばりに速い」(スポーティングニュース日本版)",
+      "url": "https://news.yahoo.co.jp/articles/d985a9a0d1bc5ef942f87060c513582884b4b982?source=rss",
+      "article_published_at": "2026-12-02T21:15:43+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "confirmed": false,
+      "event_group_key": "39c0b2784ee25017",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/d985a9a0d1bc5ef942f87060c513582884b4b982?source=rss"
       ],
       "article_count": 1
     },
@@ -345,16 +480,43 @@
       "article_count": 1
     },
     {
-      "id": "25e46a98e6b2929cf36b",
+      "id": "b91d0598cf2fb4ed8ff0",
       "source": "SPICE",
-      "title": "「ドラマからそのまま出てきたような感覚で」～舞台『永久少年 Eternal Boys THE STAGE』”エタボ”キャストインタビュー",
-      "url": "https://spice.eplus.jp/articles/350551",
-      "article_published_at": "2026-12-01T09:00:00+00:00",
+      "title": "プリンセス プリンセスが、31年ぶりに正月に帰ってくる『吉例 謹賀新年上映』兵庫・東京で開催、スタンディングも拍手・歓声もOK",
+      "url": "https://spice.eplus.jp/articles/350869",
+      "article_published_at": "2026-12-02T09:30:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "a08872c1303595c0",
+      "priority": "一般",
+      "participation_scope": "関東現地候補",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/350869"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "614926dd997582387b5b",
+      "source": "Yahoo!エンタメ",
+      "title": "ムロツヨシ主演ドラマに仲里依紗！　エリート警視役でムロとバディ　7年ぶり共演「凄くワクワク」(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/ea446f5f41c91aa9eb1d8a0fc94cae8c11446fbe?source=rss",
+      "article_published_at": "2026-12-02T21:30:00+00:00",
       "event_date": null,
       "status": "対象外",
       "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "fe700a25fae187cb",
+      "event_group_key": "55e4f54e06b24dbe",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -367,21 +529,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350551"
+        "https://news.yahoo.co.jp/articles/ea446f5f41c91aa9eb1d8a0fc94cae8c11446fbe?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "185425806efdd31d7a91",
+      "id": "9771e8f05b88d9a85e0b",
       "source": "Yahoo!スポーツ",
-      "title": "「ああ！『歴代最強級』の韓国、日本に崩された」U-17日本代表が日韓戦で3発完勝！ 韓国メディアも嘆き【U-17W杯】(フットボールチャンネル)",
-      "url": "https://news.yahoo.co.jp/articles/fa5189556149325f21669c3af7c1909155c094fc?source=rss",
-      "article_published_at": "2026-12-01T15:18:16+00:00",
+      "title": "〝戦うバービー人形〟Ｃｈｉ　Ｃｈｉが海外進出へ本腰　英語音声＆字幕のドラマ視聴で猛勉強(東スポWEB)",
+      "url": "https://news.yahoo.co.jp/articles/d5e2edbfe426b0abb69b230ebd548a904ab03e79?source=rss",
+      "article_published_at": "2026-12-02T21:15:32+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "f00a25a627641177",
+      "event_group_key": "5f681a8658ce71d6",
       "priority": "一般",
       "participation_scope": "海外開催・日本からの視聴方法を要確認",
       "verification": {
@@ -394,7 +556,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/fa5189556149325f21669c3af7c1909155c094fc?source=rss"
+        "https://news.yahoo.co.jp/articles/d5e2edbfe426b0abb69b230ebd548a904ab03e79?source=rss"
       ],
       "article_count": 1
     },
@@ -426,18 +588,18 @@
       "article_count": 1
     },
     {
-      "id": "df735d8264529754d5ee",
+      "id": "62d3766bf01c2e8d7c2c",
       "source": "SPICE",
-      "title": "千葉ロッテマリーンズ・サブロー監督が『新春プレミアムトークショー』を開催　コーチ＆現役選手と今シーズンを語り尽くす",
-      "url": "https://spice.eplus.jp/articles/350855",
-      "article_published_at": "2026-12-01T09:00:00+00:00",
+      "title": "芸術監督・上村聡史の素顔に迫る　新国立劇場『ドラマクエスト』第一弾、トークイベントを開催",
+      "url": "https://spice.eplus.jp/articles/350900",
+      "article_published_at": "2026-12-02T09:21:48+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "95d6bb4c685361f7",
+      "event_group_key": "a8df881f67c17c49",
       "priority": "一般",
-      "participation_scope": "関東現地候補",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -448,23 +610,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350855"
+        "https://spice.eplus.jp/articles/350900"
       ],
       "article_count": 1
     },
     {
-      "id": "bb6bffa5f01f70c81d02",
-      "source": "Yahoo!スポーツ",
-      "title": "U-17日本代表、日韓戦で文句なしの出来。MVPは“最強の壁“に【韓国戦どこよりも早い採点】(フットボールチャンネル)",
-      "url": "https://news.yahoo.co.jp/articles/51c3ebb4341ffea697599d3d7f84a9586c92ed13?source=rss",
-      "article_published_at": "2026-12-01T15:07:07+00:00",
+      "id": "52f5fbf388ab12501e77",
+      "source": "Yahoo!エンタメ",
+      "title": "工藤静香「お腹いっぱいでダラダラ」「お風呂も入っていない」公演後にまさかの報告「想像できない」ファン騒然(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/04a192da3839f81fe899ec6791f01eda5fac5f9c?source=rss",
+      "article_published_at": "2026-12-02T21:20:56+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "c480277457e1c4a5",
+      "event_group_key": "77b4237015e16b60",
       "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -475,7 +637,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/51c3ebb4341ffea697599d3d7f84a9586c92ed13?source=rss"
+        "https://news.yahoo.co.jp/articles/04a192da3839f81fe899ec6791f01eda5fac5f9c?source=rss"
       ],
       "article_count": 1
     },
@@ -507,16 +669,16 @@
       "article_count": 1
     },
     {
-      "id": "21c47db54fcb84ee2e3d",
+      "id": "d45ca1c99e946b956e71",
       "source": "SPICE",
-      "title": "尾崎豊の誕生日に、息子の尾崎裕哉が熱唱『OZAKI PLAYS OZAKI 3.』ファイナル東京公演【オフィシャルレポート到着】",
-      "url": "https://spice.eplus.jp/articles/350859",
-      "article_published_at": "2026-12-01T08:00:00+00:00",
+      "title": "聖夜の大爆笑！チョコレートプラネットのディナーショーがホテルニューオータニ（東京）にて開催",
+      "url": "https://spice.eplus.jp/articles/350885",
+      "article_published_at": "2026-12-02T09:00:00+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "開催後のレポート・振り返り記事のため",
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "39d0cecf92382db8",
+      "event_group_key": "722280d322a7bf9b",
       "priority": "一般",
       "participation_scope": "関東現地候補",
       "verification": {
@@ -529,23 +691,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350859"
+        "https://spice.eplus.jp/articles/350885"
       ],
       "article_count": 1
     },
     {
-      "id": "8deff0d2993152e59972",
-      "source": "Yahoo!スポーツ",
-      "title": "【U―17W杯】日韓戦を制した日本が5大会連続の16強　1次リーグ3戦全勝の韓国に3―0(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/803dc56ece9087316b88c2ea2883cbd8725a61f6?source=rss",
-      "article_published_at": "2026-12-01T15:03:19+00:00",
+      "id": "66966656c94666d25d9d",
+      "source": "Yahoo!エンタメ",
+      "title": "サトシ、“ワケあり風俗嬢”と偶然再会…　3日放送『赤灯えれじい』第9話【ネタバレあり】(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/826c9bc39bf480187e3569d0f6ab8bda88f51c39?source=rss",
+      "article_published_at": "2026-12-02T21:05:00+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "b7c5535828ec5918",
+      "event_group_key": "a9d3a867d4d2b662",
       "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -556,7 +718,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/803dc56ece9087316b88c2ea2883cbd8725a61f6?source=rss"
+        "https://news.yahoo.co.jp/articles/826c9bc39bf480187e3569d0f6ab8bda88f51c39?source=rss"
       ],
       "article_count": 1
     },
@@ -588,16 +750,16 @@
       "article_count": 1
     },
     {
-      "id": "0803c033310c1e363fff",
+      "id": "19972067f5bd6dcf7d31",
       "source": "SPICE",
-      "title": "工藤静香、デビュー40周年イヤーの2027年に日本武道館公演を開催",
-      "url": "https://spice.eplus.jp/articles/350856",
-      "article_published_at": "2026-12-01T08:00:00+00:00",
+      "title": "LiSA、ソロデビュー15周年を締めくくる自身初のドーム公演開催決定",
+      "url": "https://spice.eplus.jp/articles/350887",
+      "article_published_at": "2026-12-02T08:30:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "9d85f79b33f963b6",
+      "event_group_key": "e8a0b95020dc1440",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -610,23 +772,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350856"
+        "https://spice.eplus.jp/articles/350887"
       ],
       "article_count": 1
     },
     {
-      "id": "edd6037d4de8c189978c",
-      "source": "Yahoo!スポーツ",
-      "title": "【U-17W杯速報】日本が3戦全勝の韓国に3-0快勝！ 齋藤翔ら3発でベスト16進出(スポーティングニュース日本版)",
-      "url": "https://news.yahoo.co.jp/articles/50fa092ee3c6271d7ca3744d6397fe5bbd49c0a2?source=rss",
-      "article_published_at": "2026-12-01T14:59:25+00:00",
+      "id": "90a74e00d9a4bbb66d6d",
+      "source": "Yahoo!エンタメ",
+      "title": "「だいぶちっさくなった…」〝ゴリさん〟竜雷太、86歳のドラマ出演姿に「存在感ハンパない」「今も現役で仕事こなしてる」「いつまでも元気でいて欲しい」(西スポWEB OTTO!)",
+      "url": "https://news.yahoo.co.jp/articles/51e6699f6fce399a92fc8413ce9557e7271cd1cc?source=rss",
+      "article_published_at": "2026-12-02T21:02:40+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "cc1af16ffa0e2c86",
+      "event_group_key": "bfba34b9edb54b26",
       "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -637,7 +799,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/50fa092ee3c6271d7ca3744d6397fe5bbd49c0a2?source=rss"
+        "https://news.yahoo.co.jp/articles/51e6699f6fce399a92fc8413ce9557e7271cd1cc?source=rss"
       ],
       "article_count": 1
     },
@@ -669,16 +831,16 @@
       "article_count": 1
     },
     {
-      "id": "892434de42b5ecd0186a",
+      "id": "b9a20c9cced98bcde7f8",
       "source": "SPICE",
-      "title": "トヨタグループとウィーン国立歌劇場の特別協力による『トヨタ・マスター・プレイヤーズ，ウィーン』27年春に全国7都市で開催",
-      "url": "https://spice.eplus.jp/articles/350702",
-      "article_published_at": "2026-12-01T07:17:40+00:00",
+      "title": "2027年新春、サントリーホール開館40周年を祝して、ヴァイオリニスト・五嶋みどりによる2日間にわたる特別公演が開催",
+      "url": "https://spice.eplus.jp/articles/350853",
+      "article_published_at": "2026-12-02T08:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "884cc4a2cb27a150",
+      "event_group_key": "b52d8911aa531c22",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -691,102 +853,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350702"
+        "https://spice.eplus.jp/articles/350853"
       ],
       "article_count": 1
     },
     {
-      "id": "8adbef9930cffc65d0fa",
-      "source": "Yahoo!スポーツ",
-      "title": "【Ｕ－１７Ｗ杯】若き日本代表が韓国に３―０完勝で１６強進出…“ドーハの歓喜”スペイン戦からちょうど４年(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/d8f7856823b5cb8cebfe247f4253a9c654ac1db1?source=rss",
-      "article_published_at": "2026-12-01T14:55:10+00:00",
+      "id": "b6693f7fe35a098fc854",
+      "source": "Yahoo!エンタメ",
+      "title": "劇場版『名探偵コナン』30周年記念企画　『金曜ロードショー』で放送してほしい過去作募集(リアルサウンド)",
+      "url": "https://news.yahoo.co.jp/articles/2b28b2226537d8719bd791f28af358f13feff0f9?source=rss",
+      "article_published_at": "2026-12-02T21:02:12+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "6a28cbcb25289744",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/d8f7856823b5cb8cebfe247f4253a9c654ac1db1?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "2019dff332c4508af59f",
-      "source": "AstroArts",
-      "title": "惑星探査機「ボイジャー1号」、地球から「1光日」の距離に到達",
-      "url": "https://www.astroarts.co.jp/article/hl/a/14777_voyager1",
-      "article_published_at": "2026-11-18T10:16:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
-      "confirmed": false,
-      "event_group_key": "992b2a145556c6da",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://www.astroarts.co.jp/article/hl/a/14777_voyager1"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "cd5216d416224fcadfe3",
-      "source": "Yahoo!スポーツ",
-      "title": "日本がU-17W杯での“日韓戦”を制す！ 齋藤翔の先制弾に中島璃久＆高木瑛人も決めて韓国を3発撃破！｜韓国 vs 日本｜FIFA U-17ワールドカップ(DAZN News)",
-      "url": "https://news.yahoo.co.jp/articles/985f95debfc842fdba50ae4ffb4a45a32c0d7069?source=rss",
-      "article_published_at": "2026-12-01T14:54:25+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "df48bab0eca6c9b3",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/985f95debfc842fdba50ae4ffb4a45a32c0d7069?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "43319ba26dd52de74f89",
-      "source": "AstroArts",
-      "title": "星空のもとで癒しのひと時　20日に「熟睡プラ寝たリウム」YouTube生配信",
-      "url": "https://www.astroarts.co.jp/article/hl/a/14779_goodsleep",
-      "article_published_at": "2026-11-18T09:45:09+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
-      "confirmed": false,
-      "event_group_key": "28cd86cbccd962c1",
+      "event_group_key": "822613733f2239f7",
       "priority": "一般",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
@@ -799,23 +880,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://www.astroarts.co.jp/article/hl/a/14779_goodsleep"
+        "https://news.yahoo.co.jp/articles/2b28b2226537d8719bd791f28af358f13feff0f9?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "4794742bb2b76a20318d",
-      "source": "Yahoo!スポーツ",
-      "title": "韓国撃破！ サッカーU-17日本代表がラウンド16進出決定！ 齋藤翔＆中島璃久＆高木瑛人のゴールで3発完勝【U-17W杯】(フットボールチャンネル)",
-      "url": "https://news.yahoo.co.jp/articles/04cbc34a00e84d977516935ecbd11c54190949f9?source=rss",
-      "article_published_at": "2026-12-01T14:54:11+00:00",
+      "id": "e49b40b839565617637b",
+      "source": "SPICE",
+      "title": "羅向vsウォーワンチャイ王者決定戦など五大タイトルマッチ開催！　12/13『Shimizu presents BOM52』主要対戦カード発表",
+      "url": "https://spice.eplus.jp/articles/350447",
+      "article_published_at": "2026-12-02T07:24:46+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "822e252787bec554",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
+      "event_group_key": "4a6f99a2b4429827",
+      "priority": "スポーツ試合予定",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -826,48 +907,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/04cbc34a00e84d977516935ecbd11c54190949f9?source=rss"
+        "https://spice.eplus.jp/articles/350447"
       ],
       "article_count": 1
     },
     {
-      "id": "4304a0b3f422432f0ea6",
-      "source": "Yahoo!スポーツ",
-      "title": "U17日本代表、“日韓対決”制しラウンド16へ進出！　3得点でGS全勝突破の韓国に快勝(サッカーキング)",
-      "url": "https://news.yahoo.co.jp/articles/086f238d69da58f414239b3f852677fa31fc34e4?source=rss",
-      "article_published_at": "2026-12-01T14:52:43+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "c98ab92aacaef763",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/086f238d69da58f414239b3f852677fa31fc34e4?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "f83ca91a320498f2585d",
-      "source": "Yahoo!スポーツ",
-      "title": "日本が日韓戦を制してU-17W杯16強入り!! FW齋藤翔が先制ヘッド、MF中島璃久とFW高木瑛人の追加点で完封勝利(ゲキサカ)",
-      "url": "https://news.yahoo.co.jp/articles/a223f3adbf2bf0429716a760c3ecd5096f474e30?source=rss",
-      "article_published_at": "2026-12-01T14:52:02+00:00",
+      "id": "0f1a4fd15627fc5dfd20",
+      "source": "Yahoo!エンタメ",
+      "title": "ゲンジブ杢代和人が新ドラマ「この世は戦う価値がある」に出演、無気力な若手社員役(音楽ナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/51ff6696791e50aee3686d062e10d374c5096ee1?source=rss",
+      "article_published_at": "2026-12-02T21:00:49+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "試合結果・一般ニュースのため",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "cffb8ab2f4f5ffa1",
+      "event_group_key": "5592774993e83b65",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -880,21 +934,48 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/a223f3adbf2bf0429716a760c3ecd5096f474e30?source=rss"
+        "https://news.yahoo.co.jp/articles/51ff6696791e50aee3686d062e10d374c5096ee1?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "c57cd9e0ea773fb07622",
-      "source": "Yahoo!スポーツ",
-      "title": "Ｕ-17日本代表が“日韓戦”を制してベスト16進出！ 齋藤翔、中島璃久、髙木瑛人がゴール！ GS３連勝の相手に３－０完勝【U-17W杯】(SOCCER DIGEST Web)",
-      "url": "https://news.yahoo.co.jp/articles/f27d27e12eeb5f25b220f324124cd0cfb3c68d5a?source=rss",
-      "article_published_at": "2026-12-01T14:52:00+00:00",
+      "id": "3fd5ef44f91297ca1dba",
+      "source": "SPICE",
+      "title": "ラプンツェル役に長屋晴子（緑黄色社会）、フリン・ライダー役には與那城奨（JO1）の出演が決定　『塔の上のラプンツェル』イン・コンサート",
+      "url": "https://spice.eplus.jp/articles/350893",
+      "article_published_at": "2026-12-02T07:18:25+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "5edd1e47261e01fa",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/350893"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "78c6e5021556edb9b722",
+      "source": "SPICE",
+      "title": "リアル脱出ゲーム『終わらないクリスマスからの脱出』と同会場で開催 ！「SCRAP Christmas Market」を巡って楽しむ『クリスマス謎解きミッション』の詳細情報公開",
+      "url": "https://spice.eplus.jp/articles/350861",
+      "article_published_at": "2026-12-02T07:00:00+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "0090c68d8869c05a",
+      "event_group_key": "6d2d9c1a9b72f176",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -907,115 +988,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/f27d27e12eeb5f25b220f324124cd0cfb3c68d5a?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "07d17f4aceb9614180db",
-      "source": "Yahoo!スポーツ",
-      "title": "U-17日本代表、韓国を下してW杯ラウンド16進出決定　組織力で圧倒…完全シャットアウトの3-0快勝(FOOTBALL ZONE)",
-      "url": "https://news.yahoo.co.jp/articles/690c916ba7c3f1ab0af5042ba8c682b0b83aba0c?source=rss",
-      "article_published_at": "2026-12-01T14:51:34+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "3b03a32b514fdb26",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/690c916ba7c3f1ab0af5042ba8c682b0b83aba0c?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "f5176d9e6b48423a8df6",
-      "source": "Yahoo!スポーツ",
-      "title": "U-17日本代表、韓国相手に3-0勝利　途中出場の中島璃久＆高木瑛人が追加点…日韓戦に完勝でベスト16進出(FOOTBALL ZONE)",
-      "url": "https://news.yahoo.co.jp/articles/f39217e94f1f50bd04b68157e0a8c8242237b733?source=rss",
-      "article_published_at": "2026-12-01T14:31:59+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "試合結果・一般ニュースのため",
-      "confirmed": false,
-      "event_group_key": "d9198107e308da1b",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/f39217e94f1f50bd04b68157e0a8c8242237b733?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "d6ee971be1f1e7f0949c",
-      "source": "Yahoo!スポーツ",
-      "title": "京都、敵地でブリーラムに敗戦…開幕節以来の黒星でACLEリーグフェーズ突破へ足踏み(サッカーキング)",
-      "url": "https://news.yahoo.co.jp/articles/145365decddd4f29182483eb7dd65e019f31ad31?source=rss",
-      "article_published_at": "2026-12-01T14:08:12+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "試合結果・一般ニュースのため",
-      "confirmed": false,
-      "event_group_key": "6efb7d6d6ce995de",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/145365decddd4f29182483eb7dd65e019f31ad31?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "202001b02a56f3903210",
-      "source": "Yahoo!スポーツ",
-      "title": "京都サンガF.C.、最後まで1点が遠く…敵地でブリーラムに敗戦。ACLE開幕節以来の黒星(フットボールチャンネル)",
-      "url": "https://news.yahoo.co.jp/articles/54a2ca45f05a31302a2ca1779fc2ef562aa9183f?source=rss",
-      "article_published_at": "2026-12-01T14:07:29+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "試合結果・一般ニュースのため",
-      "confirmed": false,
-      "event_group_key": "b318d3acfe9b4128",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/54a2ca45f05a31302a2ca1779fc2ef562aa9183f?source=rss"
+        "https://spice.eplus.jp/articles/350861"
       ],
       "article_count": 1
     }
