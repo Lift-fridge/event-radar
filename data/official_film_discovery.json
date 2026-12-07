@@ -1,6 +1,6 @@
 {
   "data_kind": "unverified_official_japanese_film_release_candidates",
-  "generated_at": "2026-12-06T16:29:49+09:00",
+  "generated_at": "2026-12-07T17:06:44+09:00",
   "source_reports": [
     {
       "source": "東宝",
@@ -12,7 +12,7 @@
       "source": "ワーナー・ブラザース",
       "url": "https://www.warnerbros.co.jp/movie/",
       "status": "ok",
-      "extracted_count": 4
+      "extracted_count": 5
     }
   ],
   "items": [
