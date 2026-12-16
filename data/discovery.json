@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:31:52+00:00",
+  "updated_at": "2026-12-16T11:44:01+00:00",
   "data_kind": "classified_unverified_news_leads",
   "message": "記事の公開日はイベント開催日ではありません。開催日時と日本での視聴・参加方法を公式情報で確認するまで、確定イベント一覧には掲載しません。",
   "successful_sources": 7,
@@ -15,76 +15,22 @@
     }
   ],
   "classification_counts": {
-    "推薦候補": 0,
-    "要確認": 37,
-    "対象外": 7
+    "推薦候補": 2,
+    "要確認": 23,
+    "対象外": 5
   },
   "items": [
     {
-      "id": "01789530321d8b060e43",
+      "id": "ef50bab9e70818430d8d",
       "source": "SPICE",
-      "title": "『芳雄のミュー』1/13の放送はミュージカル『ジャック・ザ・リッパー』から木村達成、平間壮一がゲスト出演",
-      "url": "https://spice.eplus.jp/articles/351256",
-      "article_published_at": "2026-12-15T13:00:00+00:00",
+      "title": "榊原郁恵、芸能生活50周年記念公演への思い「にぎやかで華やかな舞台」に【インタビュー】",
+      "url": "https://spice.eplus.jp/articles/350255",
+      "article_published_at": "2026-12-16T10:30:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "推薦候補",
+      "classification_reason": "主要イベントまたは幅広い関心が見込める題材を含むため",
       "confirmed": false,
-      "event_group_key": "f878a3c9d28cf9d7",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351256"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "056a1d91780e30a21cfa",
-      "source": "Yahoo!エンタメ",
-      "title": "松任谷由実「肉体が変わっていっても私はユーミンであり続けようと思う」全国ツアー東京公演で”生涯現役”宣言　imaseとのコラボ曲をライブ初披露(中日スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/1c266da5957edf2b7615a4d07080d049a314027a?source=rss",
-      "article_published_at": "2026-12-15T19:00:52+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "f9dafae55cfac20c",
-      "priority": "一般",
-      "participation_scope": "関東現地候補",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/1c266da5957edf2b7615a4d07080d049a314027a?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "d678991feabc94529d0b",
-      "source": "Yahoo!スポーツ",
-      "title": "U18日本代表に中村俊輔監督浮上!JFAから既に打診　森保Jでコーチ＆若手への指導力を高評価(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/6a83139c0c95553acdc82b15aa548b9796598f42?source=rss",
-      "article_published_at": "2026-12-15T19:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "fa6aa19a0e78d6e8",
+      "event_group_key": "d84be212dffd229a",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -97,21 +43,75 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/6a83139c0c95553acdc82b15aa548b9796598f42?source=rss"
+        "https://spice.eplus.jp/articles/350255"
       ],
       "article_count": 1
     },
     {
-      "id": "083ea24347916786f8d4",
+      "id": "7ae0bd27c6dacbf38316",
+      "source": "Yahoo!エンタメ",
+      "title": "IMP．が小渕健太郎のギター演奏で新アルバムのリード曲を熱唱　コブクロファンの松井奏は思わず感涙　初のショーケースライブ開催(中日スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/4d4e74690fb63a0965de9f5b16e558cb7d582852?source=rss",
+      "article_published_at": "2026-12-16T11:30:52+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "0a9aa4a178f4e403",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/4d4e74690fb63a0965de9f5b16e558cb7d582852?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "4e0d14144450d4b82c82",
+      "source": "Yahoo!スポーツ",
+      "title": "ブルを射抜いた本人は勝利を確信できず…目の難病を抱える39歳がダーツ世界選手権で演じた死闘(スポーティングニュース日本版)",
+      "url": "https://news.yahoo.co.jp/articles/9460d33a4724e38f5daa8e28541ed92ee79e15b2?source=rss",
+      "article_published_at": "2026-12-16T11:41:41+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "試合結果・一般ニュースのため",
+      "confirmed": false,
+      "event_group_key": "813d451ff9e89023",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/9460d33a4724e38f5daa8e28541ed92ee79e15b2?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "18792c2c707fb4e7495b",
       "source": "AstroArts",
-      "title": "2026年12月14日 ふたご座流星群が極大",
-      "url": "https://www.astroarts.co.jp/article/hl/a/14275_ph261214",
-      "article_published_at": "2026-12-14T14:04:53+00:00",
+      "title": "2026年12月23日 こぐま座流星群が極大",
+      "url": "https://www.astroarts.co.jp/article/hl/a/14785_ph261223",
+      "article_published_at": "2026-12-16T09:17:22+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
       "confirmed": false,
-      "event_group_key": "5d55d8b5d3fa78ac",
+      "event_group_key": "c147c097d7d04707",
       "priority": "天文現象",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -124,7 +124,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://www.astroarts.co.jp/article/hl/a/14275_ph261214"
+        "https://www.astroarts.co.jp/article/hl/a/14785_ph261223"
       ],
       "article_count": 1
     },
@@ -156,16 +156,16 @@
       "article_count": 1
     },
     {
-      "id": "6eeecf6ba0d0a834301d",
+      "id": "9c4bafe58feb32b212f5",
       "source": "SPICE",
-      "title": "『OSAKA NIGHT PARADE ～vol.16～』開催決定でおとなりにぎんが計画、SYAYOS、HINONABEが出演、“今、観ておくべき”新たな才能が交差する夜",
-      "url": "https://spice.eplus.jp/articles/351219",
-      "article_published_at": "2026-12-15T10:00:00+00:00",
+      "title": "ビジュアル系バンドのヴォーカルから本格的なクラシック声楽家に　オペラシティのコンサートホールで待望のリサイタルが近づく高島健一郎にインタビュー",
+      "url": "https://spice.eplus.jp/articles/351145",
+      "article_published_at": "2026-12-16T10:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "c5c7dbd32a6cb07b",
+      "event_group_key": "cbc87895e7bafef2",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -178,23 +178,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351219"
+        "https://spice.eplus.jp/articles/351145"
       ],
       "article_count": 1
     },
     {
-      "id": "6e752d6ee8875bd28339",
+      "id": "053ab667d7e220ad09b0",
       "source": "Yahoo!エンタメ",
-      "title": "松任谷由実の全国ホールツアー東京公演千秋楽にｉｍａｓｅがサプライズ登場「楽曲を聴いたらとてもセンスが良かったので」(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/17381b165cd9609b7a8ad1e2f682fc3ffa1cdb29?source=rss",
-      "article_published_at": "2026-12-15T19:00:09+00:00",
+      "title": "IMP.、SHOWCASE初開催！佐藤新「PINKY.の皆からたくさんの幸せをもらった」(テレビ朝日系（ANN）)",
+      "url": "https://news.yahoo.co.jp/articles/fe94f7657c59392206e7192db749fe245c4ce65e?source=rss",
+      "article_published_at": "2026-12-16T11:30:35+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "cb9cc80462fbdd3f",
+      "event_group_key": "61d92bc1013d07d7",
       "priority": "一般",
-      "participation_scope": "関東現地候補",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -205,21 +205,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/17381b165cd9609b7a8ad1e2f682fc3ffa1cdb29?source=rss"
+        "https://news.yahoo.co.jp/articles/fe94f7657c59392206e7192db749fe245c4ce65e?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "e59ee945098fc535e0b9",
+      "id": "82c3858d4faf97aee934",
       "source": "Yahoo!スポーツ",
-      "title": "フットサルが32年ブリスベン五輪採用候補(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/906ce79baccf5497c431be5d16b7e02ba7280e6a?source=rss",
-      "article_published_at": "2026-12-15T15:51:10+00:00",
+      "title": "【KEIRINグランプリ】前夜祭開催、GP9戦士集結　賞金ランクトップ古性優作「ありがたいので一番内枠から」1番車で脇本雄太に前を任せ3度目制覇へ(中日スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/26b6ded489e859dc184a8ea79ee610358682af37?source=rss",
+      "article_published_at": "2026-12-16T11:39:37+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "a16270f11bd4fba1",
+      "event_group_key": "8889c8e3c5740b23",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -232,22 +232,22 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/906ce79baccf5497c431be5d16b7e02ba7280e6a?source=rss"
+        "https://news.yahoo.co.jp/articles/26b6ded489e859dc184a8ea79ee610358682af37?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "4e9663c466480fb40ba4",
+      "id": "083ea24347916786f8d4",
       "source": "AstroArts",
-      "title": "2026年12月13日ごろ 木星とレグルスが接近",
-      "url": "https://www.astroarts.co.jp/article/hl/a/14274_ph261213",
-      "article_published_at": "2026-12-11T12:42:34+00:00",
+      "title": "2026年12月14日 ふたご座流星群が極大",
+      "url": "https://www.astroarts.co.jp/article/hl/a/14275_ph261214",
+      "article_published_at": "2026-12-14T14:04:53+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
       "confirmed": false,
-      "event_group_key": "409a601415b657cb",
-      "priority": "一般",
+      "event_group_key": "5d55d8b5d3fa78ac",
+      "priority": "天文現象",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
@@ -259,7 +259,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://www.astroarts.co.jp/article/hl/a/14274_ph261213"
+        "https://www.astroarts.co.jp/article/hl/a/14275_ph261214"
       ],
       "article_count": 1
     },
@@ -291,16 +291,16 @@
       "article_count": 1
     },
     {
-      "id": "28e7abcd97493a5abdb6",
+      "id": "09170eed708e8a286d89",
       "source": "SPICE",
-      "title": "原田優一「期待、裏切りません」～芸能生活35周年の節目に贈る感謝を込めたスペシャルステージ『望まぬ路線変更』が開幕",
-      "url": "https://spice.eplus.jp/articles/351255",
-      "article_published_at": "2026-12-15T09:30:00+00:00",
+      "title": "今年はホールから街なかまで開催！『結いのおと2027』第二弾ラインナップ発表",
+      "url": "https://spice.eplus.jp/articles/351263",
+      "article_published_at": "2026-12-16T08:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "89ec1859b0bc3d24",
+      "event_group_key": "7028ef71a630e10c",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -313,48 +313,48 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351255"
+        "https://spice.eplus.jp/articles/351263"
       ],
       "article_count": 1
     },
     {
-      "id": "aa6b92694e8c082cf453",
+      "id": "034e31a483ce81f6636b",
       "source": "Yahoo!エンタメ",
-      "title": "山崎賢人・佐野勇斗・芳根京子、東京競馬場で馬たちのドラマに思い巡らせる「よくおうちに行かせてもらったり」佐野＆山崎のプライベート交流も明らかに(モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/2284751cb159675a8ae546cde04c15a03bee3f1f?source=rss",
-      "article_published_at": "2026-12-15T19:00:04+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "イベント開催を示す情報が不足しているため",
-      "confirmed": false,
-      "event_group_key": "8b7fd8abd28c77d2",
-      "priority": "一般",
-      "participation_scope": "関東現地候補",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/2284751cb159675a8ae546cde04c15a03bee3f1f?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "6e52aa171a22557405e7",
-      "source": "Yahoo!スポーツ",
-      "title": "32年五輪、ゴルフやホッケー、馬術除外も(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/5aa75267a23d0cce5b638758129cc38d828ce055?source=rss",
-      "article_published_at": "2026-12-15T15:50:18+00:00",
+      "title": "劇場版「名探偵コナン ベイカー街の亡霊」が1月3日にBS12で放送(コミックナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/036f38a85eba9de7175f2edb3830061d67efa85e?source=rss",
+      "article_published_at": "2026-12-16T11:30:18+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "d2bbf0647ffef043",
+      "event_group_key": "8acdc613ad66f939",
+      "priority": "一般",
+      "participation_scope": "日本からの視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/036f38a85eba9de7175f2edb3830061d67efa85e?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "e7f2a796e3fabadbdd66",
+      "source": "Yahoo!スポーツ",
+      "title": "女子の入れ替え戦で開催方式と条件を決定　SVライセンスの有無次第では無条件昇降格も／SVリーグ(サンケイスポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/755e206277ae34bc794f83061291bcd4f6888f87?source=rss",
+      "article_published_at": "2026-12-16T11:30:54+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "86c100142af320dd",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -367,7 +367,88 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/5aa75267a23d0cce5b638758129cc38d828ce055?source=rss"
+        "https://news.yahoo.co.jp/articles/755e206277ae34bc794f83061291bcd4f6888f87?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "4e9663c466480fb40ba4",
+      "source": "AstroArts",
+      "title": "2026年12月13日ごろ 木星とレグルスが接近",
+      "url": "https://www.astroarts.co.jp/article/hl/a/14274_ph261213",
+      "article_published_at": "2026-12-11T12:42:34+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
+      "confirmed": false,
+      "event_group_key": "409a601415b657cb",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://www.astroarts.co.jp/article/hl/a/14274_ph261213"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "e03847c936d4ceed20da",
+      "source": "SPICE",
+      "title": "日本最大級の“文具の祭典”『文具女子博2026』が開幕、過去最多190社が集結&10回目記念の復刻企画も",
+      "url": "https://spice.eplus.jp/articles/351231",
+      "article_published_at": "2026-12-16T04:30:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "ef49b54cdf4192ec",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351231"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "d436509d7c75ab9682d3",
+      "source": "Yahoo!スポーツ",
+      "title": "《りくりゅうが結婚発表》「付き合うとか全然ない」から一転…親族、恩人が明かした急接近の全内幕(文春オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/c571e4992626e65c2cae649726b69fd815112132?source=rss",
+      "article_published_at": "2026-12-16T11:21:16+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
+      "confirmed": false,
+      "event_group_key": "d5c493e520dc6a75",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/c571e4992626e65c2cae649726b69fd815112132?source=rss"
       ],
       "article_count": 1
     },
@@ -399,17 +480,17 @@
       "article_count": 1
     },
     {
-      "id": "13e546a709b3cc5fff7a",
+      "id": "542fbfbd6b5fe101378f",
       "source": "SPICE",
-      "title": "TVアニメ『重兵装型女子高生』2027年4月放送決定！OP主題歌はFaulieu.「CHAIN」！メインビジュアル＆メインPV解禁",
-      "url": "https://spice.eplus.jp/articles/351212",
-      "article_published_at": "2026-12-15T09:15:00+00:00",
+      "title": "TVアニメ『ひらやすみ』第1話「ひらやのふたり」「ヒロトとなつみ」あらすじ＆先行カット解禁！放送開始直前プレゼントキャンペーン実施",
+      "url": "https://spice.eplus.jp/articles/351261",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "アニメの通常の新作・放送告知で、イベント情報としての独自性が低いため",
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "04f44187377f92f7",
-      "priority": "一般",
+      "event_group_key": "26476abcba97fe32",
+      "priority": "テレビ番組初回放送",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
@@ -421,48 +502,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351212"
+        "https://spice.eplus.jp/articles/351261"
       ],
       "article_count": 1
     },
     {
-      "id": "ec85094c78d9af4ffd2a",
-      "source": "Yahoo!エンタメ",
-      "title": "松任谷由実のライブにimaseがサプライズ登場　コラボ曲「文通」をステージ初披露　〝文通形式〟で楽曲制作(サンケイスポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/845bf9f4a5f718cf5e81f2bf53245045c34c4fe7?source=rss",
-      "article_published_at": "2026-12-15T19:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "f50eb1e96bbaa997",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/845bf9f4a5f718cf5e81f2bf53245045c34c4fe7?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c666fdea0d6c7a4d689a",
+      "id": "76b23f4c43facd365298",
       "source": "Yahoo!スポーツ",
-      "title": "メッシ、MLSで3シーズン連続のMVPを受賞！　31試合出場26G14A…得票率79.11％と圧倒的支持(サッカーキング)",
-      "url": "https://news.yahoo.co.jp/articles/5e0cf6f3ace9f7969c621d53c5a08111699d204d?source=rss",
-      "article_published_at": "2026-12-15T15:42:19+00:00",
+      "title": "五輪肥大化と開催経費増大を背景に、実施競技の選定方法変更　「持続可能性を確保を」(産経新聞)",
+      "url": "https://news.yahoo.co.jp/articles/7f1eec7e8c3a4f7552b38fee7a4bde333607248c?source=rss",
+      "article_published_at": "2026-12-16T11:18:28+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
       "confirmed": false,
-      "event_group_key": "634d1ac4e0cd6148",
+      "event_group_key": "dae989c3f73385eb",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -475,7 +529,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/5e0cf6f3ace9f7969c621d53c5a08111699d204d?source=rss"
+        "https://news.yahoo.co.jp/articles/7f1eec7e8c3a4f7552b38fee7a4bde333607248c?source=rss"
       ],
       "article_count": 1
     },
@@ -507,16 +561,16 @@
       "article_count": 1
     },
     {
-      "id": "d863c95cc371612bf2ff",
+      "id": "8e3a70e98cb96e7f0aba",
       "source": "SPICE",
-      "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコが中心となり作り上げる“ここでしか実現できないコラボステージ”、ものまねライブの新章開幕『無双!! ものまねLIVE』山梨公演レポート",
-      "url": "https://spice.eplus.jp/articles/350485",
-      "article_published_at": "2026-12-15T09:05:02+00:00",
+      "title": "PUFFY、4年ぶりのビルボードライブ・ツアーを開催、デビュー30周年を迎えたふたりの変わらない魅力を味わって",
+      "url": "https://spice.eplus.jp/articles/351275",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "開催後のレポート・振り返り記事のため",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "37580290e204c020",
+      "event_group_key": "58b681bb613b0078",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -529,48 +583,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/350485"
+        "https://spice.eplus.jp/articles/351275"
       ],
       "article_count": 1
     },
     {
-      "id": "0e4fbc03860e47d6e9f4",
-      "source": "Yahoo!エンタメ",
-      "title": "松任谷由実　72歳で全国72公演「肉体は変わっても、私はこれからもユーミン」imaseサプライズ登場(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/ed03c331162c31b1b4718afeccc749d489543fd6?source=rss",
-      "article_published_at": "2026-12-15T19:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "13a9812afba73073",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/ed03c331162c31b1b4718afeccc749d489543fd6?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "48ac85e90683ab4ef9b1",
+      "id": "7d41f960307cd10bac26",
       "source": "Yahoo!スポーツ",
-      "title": "【大村ボート・ＧＰシリーズ】上野真之介　次点でＧＰ出場逃したウップン晴らすイン逃げ「足は悪くない」(東スポWEB)",
-      "url": "https://news.yahoo.co.jp/articles/842b122a1ea5c4fb5ff5c6c6e8a568e40ed4ecf8?source=rss",
-      "article_published_at": "2026-12-15T15:15:29+00:00",
+      "title": "ロス五輪目指す東洋大の逸材DF岡部タリクカナイ颯斗「ファンダイクみたいな選手になりたい」(日刊スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/b58497cfc2570ddcb21df4faae61e5698c5eeb37?source=rss",
+      "article_published_at": "2026-12-16T11:17:40+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
       "confirmed": false,
-      "event_group_key": "83e54818ebe95844",
+      "event_group_key": "6d5a28b655a2ff8a",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -583,7 +610,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/842b122a1ea5c4fb5ff5c6c6e8a568e40ed4ecf8?source=rss"
+        "https://news.yahoo.co.jp/articles/b58497cfc2570ddcb21df4faae61e5698c5eeb37?source=rss"
       ],
       "article_count": 1
     },
@@ -615,16 +642,16 @@
       "article_count": 1
     },
     {
-      "id": "99abf937444fb3e67eb9",
+      "id": "378671e916682ad51353",
       "source": "SPICE",
-      "title": "澤部渡（スカート）、さとうもかが歌いまくる！2マンライブ“歌い倒れ新年会”月見ル君想フで開催",
-      "url": "https://spice.eplus.jp/articles/351239",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
+      "title": "神戸『アコースティックフェスティバル』2027年も開催決定、約60組のアーティストが11会場に集結",
+      "url": "https://spice.eplus.jp/articles/351271",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "status": "推薦候補",
+      "classification_reason": "主要イベントまたは幅広い関心が見込める題材を含むため",
       "confirmed": false,
-      "event_group_key": "741d700db9388a78",
+      "event_group_key": "b8ef7f8b902007cd",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -637,23 +664,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351239"
+        "https://spice.eplus.jp/articles/351271"
       ],
       "article_count": 1
     },
     {
-      "id": "3d080a314f881fe8c667",
-      "source": "Yahoo!エンタメ",
-      "title": "「まじhotでsorry」が人気のBENNYメジャーデビュー　フォーライフから配信リリース(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/323470b838d812ab29a2138a468d7d852605dd9d?source=rss",
-      "article_published_at": "2026-12-15T19:00:00+00:00",
+      "id": "42498d5b49c8f836396b",
+      "source": "Yahoo!スポーツ",
+      "title": "元日本代表ＤＦ加地亮氏が「列車内安全活動強化期間暴力行為等追放キャンペーン」に登場　チアの次女とも初共演に照れ笑い(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/3a7783ce27f541782f367db84e8694f539960fcb?source=rss",
+      "article_published_at": "2026-12-16T11:14:34+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
       "confirmed": false,
-      "event_group_key": "c54ecd44c70a8f2b",
+      "event_group_key": "6d3ab5376651afd7",
       "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -664,7 +691,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/323470b838d812ab29a2138a468d7d852605dd9d?source=rss"
+        "https://news.yahoo.co.jp/articles/3a7783ce27f541782f367db84e8694f539960fcb?source=rss"
       ],
       "article_count": 1
     },
@@ -696,45 +723,18 @@
       "article_count": 1
     },
     {
-      "id": "7f63b71f11af6adcfe75",
+      "id": "3e313eb080f075d61e18",
       "source": "SPICE",
-      "title": "FM802が送るロック大忘年会『RADIO CRAZY』で新日本プロレス スペシャルマッチ開催決定&対戦カード発表、棚橋弘至（新日本プロレス）と木内泰史（サンボマスター）のトークショーも",
-      "url": "https://spice.eplus.jp/articles/351258",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "0b24cd84d2370ad0",
-      "priority": "スポーツ試合予定",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351258"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "ce40728fcdba9375cd32",
-      "source": "Yahoo!エンタメ",
-      "title": "SixTONES「バディーズ」、自身初「週間デジタル」1位　ジェシー主演ドラマ主題歌【オリコンランキング】(オリコン)",
-      "url": "https://news.yahoo.co.jp/articles/1fe1217f8f439ce4b4bc5adff187d5a1af14aa4d?source=rss",
-      "article_published_at": "2026-12-15T19:00:00+00:00",
+      "title": "TVアニメ『黒岩メダカに私の可愛いが通じない Season2』『ジャイアントお嬢様』で主演キャストを務める芹澤優に迫る！特別番組『アニメと　～芹澤 優～』放送決定",
+      "url": "https://spice.eplus.jp/articles/351265",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "イベント開催を示す情報が不足しているため",
+      "classification_reason": "アニメの通常の新作・放送告知で、イベント情報としての独自性が低いため",
       "confirmed": false,
-      "event_group_key": "7e64fc42da55f3ea",
+      "event_group_key": "fc0b39fda5d16db9",
       "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -745,7 +745,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/1fe1217f8f439ce4b4bc5adff187d5a1af14aa4d?source=rss"
+        "https://spice.eplus.jp/articles/351265"
       ],
       "article_count": 1
     },
@@ -777,43 +777,43 @@
       "article_count": 1
     },
     {
-      "id": "33b4af96c4d74fef7834",
+      "id": "49bd1b2ff8c1dc507396",
       "source": "SPICE",
-      "title": "デジモン30周年を記念した完全新作、TVアニメ『デジモンアオノアカシ』放送決定！キャストに川島零士、井上麻里奈、若山詩音、早見沙織！",
-      "url": "https://spice.eplus.jp/articles/351247",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
+      "title": "名古屋で開催の『年末調整GIG 2026』タイムテーブルを発表",
+      "url": "https://spice.eplus.jp/articles/351262",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "1b1ed3de14238e3a",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351262"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "008e6922c347e56790a8",
+      "source": "SPICE",
+      "title": "新倉瞳、デビュー20周年を記念した公演『ベートーヴェンの小径』開催　南沢奈央を語りに迎え音楽劇形式で～レポート＆公演写真が到着",
+      "url": "https://spice.eplus.jp/articles/351157",
+      "article_published_at": "2026-12-16T03:00:00+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "アニメの通常の新作・放送告知で、イベント情報としての独自性が低いため",
+      "classification_reason": "開催後のレポート・振り返り記事のため",
       "confirmed": false,
-      "event_group_key": "76535b5823902ddf",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351247"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "93791259dec630e48e19",
-      "source": "Yahoo!エンタメ",
-      "title": "『アベンジャーズ／ドゥームズデイ』世界初上映　ロバート・ダウニー・Jr.らキャスト＆製作陣が集結(オリコン)",
-      "url": "https://news.yahoo.co.jp/articles/9b1e0766de40ac090c31f0aeaac542b3b92a1496?source=rss",
-      "article_published_at": "2026-12-15T15:29:21+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "99554a385a17c7db",
+      "event_group_key": "255de624a0a20471",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -826,385 +826,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/9b1e0766de40ac090c31f0aeaac542b3b92a1496?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "2c8e94d6c53a3ee62a6e",
-      "source": "AstroArts",
-      "title": "星ナビ1月号は「星空ハンドブック2027」と「星のゆく年くる年」",
-      "url": "https://www.astroarts.co.jp/article/hl/a/14794_hoshinavi",
-      "article_published_at": "2026-12-02T09:59:14+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
-      "confirmed": false,
-      "event_group_key": "6a032647e63564a4",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://www.astroarts.co.jp/article/hl/a/14794_hoshinavi"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c67fa504cc9fb116e43c",
-      "source": "SPICE",
-      "title": "今年最後の夏フェスで沖縄の音楽と文化が交差したーー『MONGOL800 ga FESTIVAL What a Wonderful World!! 26』初日、Rasen Okinawa、ELLEGARDEN、AIら10組が熱演",
-      "url": "https://spice.eplus.jp/articles/350338",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "1e5d2a346fede55c",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/350338"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "d4eb9447577506f4ad5f",
-      "source": "Yahoo!エンタメ",
-      "title": "4人組バンド・sui sui duckが4曲入りEP「PATTERN」配信、KiTアルバムとしてもリリース(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/1dc4158499fa58e40091739b847e8c37562c0f1c?source=rss",
-      "article_published_at": "2026-12-15T15:01:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "6830e7c70efa47ef",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/1dc4158499fa58e40091739b847e8c37562c0f1c?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "75be714e684c90413195",
-      "source": "SPICE",
-      "title": "茨城県つくば市の廃病院・旧横田医院で“謎解き×ホラー”体験型イベント『手紙 ― 10 年越しの真実 ―』を開催",
-      "url": "https://spice.eplus.jp/articles/351233",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "bb2dfbac88dcc391",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351233"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "0cb6bdcbb28c0018564f",
-      "source": "Yahoo!エンタメ",
-      "title": "梅田サイファーMC全員参加のマイクリレー曲配信、その名も「日本語ラップ」(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/6d5a27e1502cd90ee898bc8b2d3124027e30308d?source=rss",
-      "article_published_at": "2026-12-15T15:00:47+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "a665d0c9f39a9f38",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/6d5a27e1502cd90ee898bc8b2d3124027e30308d?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "133be1baa92d1f0e82ae",
-      "source": "SPICE",
-      "title": "“ピリオドの向こう”が見えた――7つのフェスの主催者が振り返る、神戸『MASHUP FESTIVAL kobe』の手応えと可能性",
-      "url": "https://spice.eplus.jp/articles/351125",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "1c38c824351f76f6",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351125"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "12ea6103dbdd0d755e7e",
-      "source": "Yahoo!エンタメ",
-      "title": "あいみょん、新アルバムより2週連続で先行配信「オレンジジュース」と「コアラ抱っこしたい」(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/8fc863b3169c0912f9ec04a5a5a2a9cd53601d44?source=rss",
-      "article_published_at": "2026-12-15T15:00:33+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "e80a4f35911e9fb0",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/8fc863b3169c0912f9ec04a5a5a2a9cd53601d44?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "4f8978e5b87f06669c25",
-      "source": "SPICE",
-      "title": "渡辺えりにインタビュー　作・演出を手がける、完全新作公演『消えた花をさがして』に込めた熱い想いとは",
-      "url": "https://spice.eplus.jp/articles/350820",
-      "article_published_at": "2026-12-15T09:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "05f1f3ca23462a8a",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/350820"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c18086031cd7fdc2f88d",
-      "source": "Yahoo!エンタメ",
-      "title": "18scottが新曲「Money&Love」配信、主催イベントにはksr:3やSAFUJIら(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/bc4801c83019a45e72b6bb41e1f83732b3b47e55?source=rss",
-      "article_published_at": "2026-12-15T15:00:31+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "f1f4661ce4824dbe",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/bc4801c83019a45e72b6bb41e1f83732b3b47e55?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "cb767e25d0e86fb2f0ff",
-      "source": "SPICE",
-      "title": "KK's プリーストの初来日公演決定 ゲストにテイルガナーを迎えたスペシャル・ライブを開催",
-      "url": "https://spice.eplus.jp/articles/351224",
-      "article_published_at": "2026-12-15T06:51:46+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "efd3496b066c5faa",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351224"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "0f7f7b6face3a0036c04",
-      "source": "Yahoo!エンタメ",
-      "title": "3日に一度炎上しているFilix王、鎮火するため緊急アルバム配信(音楽ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/0c4facefaa55b8f8515e2d3373a49c03b3a47b29?source=rss",
-      "article_published_at": "2026-12-15T15:00:27+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "a40399ceeb16c84d",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/0c4facefaa55b8f8515e2d3373a49c03b3a47b29?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "9dcd1cc69b5b514c8f68",
-      "source": "SPICE",
-      "title": "SSPW12･16後楽園ホール大会で“リーゼント”小河彪が師匠・黒潮TOKYOジャパンのレジェンド王座に挑戦！　直前インタビュー「人気も強さも師匠を超えたい！」",
-      "url": "https://spice.eplus.jp/articles/351248",
-      "article_published_at": "2026-12-15T05:09:55+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "dd448571375b5282",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351248"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "b3fd4ab5b2fdce20f978",
-      "source": "Yahoo!エンタメ",
-      "title": "あいみょん、新アルバム『スマイル週間』より2週連続先行配信　最新ビジュアル公開も(ぴあ)",
-      "url": "https://news.yahoo.co.jp/articles/5282c40999ae4c292e679649db6fad96bb5ee167?source=rss",
-      "article_published_at": "2026-12-15T15:00:23+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "b30bbf3bebd8e628",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/5282c40999ae4c292e679649db6fad96bb5ee167?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "3a6fc9dfc5cb5d8ad2a0",
-      "source": "Yahoo!エンタメ",
-      "title": "山中柔太朗「ViVi国宝級イケメンランキング」殿堂入り記念で増刊表紙に登場 国宝級ビジュアル＆シュールな感性を融合「じゅうたろう展」開幕(モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/f9e0e26ebb16ac58e3a414f64f02b8b387a62f10?source=rss",
-      "article_published_at": "2026-12-15T15:00:05+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "ee8ee40175c510e4",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/f9e0e26ebb16ac58e3a414f64f02b8b387a62f10?source=rss"
+        "https://spice.eplus.jp/articles/351157"
       ],
       "article_count": 1
     }
