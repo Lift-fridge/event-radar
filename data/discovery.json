@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T05:20:36+00:00",
+  "updated_at": "2026-12-19T05:10:16+00:00",
   "data_kind": "classified_unverified_news_leads",
   "message": "記事の公開日はイベント開催日ではありません。開催日時と日本での視聴・参加方法を公式情報で確認するまで、確定イベント一覧には掲載しません。",
-  "successful_sources": 7,
+  "successful_sources": 6,
   "source_count": 9,
   "errors": [
     {
@@ -12,25 +12,29 @@
     {
       "source": "映画ナタリー",
       "error_type": "HTTPError"
+    },
+    {
+      "source": "NHK科学・文化",
+      "error_type": "HTTPError"
     }
   ],
   "classification_counts": {
     "推薦候補": 0,
-    "要確認": 37,
+    "要確認": 28,
     "対象外": 9
   },
   "items": [
     {
-      "id": "9786007b68ad57166463",
+      "id": "1a79770747399f02d6cf",
       "source": "SPICE",
-      "title": "鹿児島で赤﨑千夏がイベントプロデューサー『Wazze!かごちなフェス』開催、楠木ともり、伊織もえ、安野希世乃らがゲスト出演",
-      "url": "https://spice.eplus.jp/articles/351306",
-      "article_published_at": "2026-12-18T05:00:00+00:00",
+      "title": "ライブイベント『SPARK _SELF vol.2 -How do you want to spark?-』が渋谷WWW Xにて開催決定",
+      "url": "https://spice.eplus.jp/articles/351343",
+      "article_published_at": "2026-12-19T03:00:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "7c5884e273875084",
+      "event_group_key": "4fc98da9067e3a24",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -43,21 +47,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351306"
+        "https://spice.eplus.jp/articles/351343"
       ],
       "article_count": 1
     },
     {
-      "id": "54a24a2e6278a5ab17a6",
+      "id": "a26fccc4f78593239261",
       "source": "Yahoo!エンタメ",
-      "title": "木村達成 ２、５次元の舞台からグランドミュージカルへ、そして大河ドラマなど映像作品にも次々に出演！(テレビ朝日系（ANN）)",
-      "url": "https://news.yahoo.co.jp/articles/83b879bdb9458ec325a3373c1c1c21df728784b7?source=rss",
-      "article_published_at": "2026-12-18T05:18:14+00:00",
+      "title": "『ワールドトリガー』完全新作アニメ来年10月放送　「黒トリガー争奪編」映像公開でREBOOT企画(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/b05d65aa457a4070e78a85c1f46a10836ef98bbc?source=rss",
+      "article_published_at": "2026-12-19T05:05:33+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "イベント開催を示す情報が不足しているため",
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "96e174bdbd4e8c17",
+      "event_group_key": "d76dd268ed49f22e",
       "priority": "一般",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
@@ -70,21 +74,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/83b879bdb9458ec325a3373c1c1c21df728784b7?source=rss"
+        "https://news.yahoo.co.jp/articles/b05d65aa457a4070e78a85c1f46a10836ef98bbc?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "47d91c560f18e4e805c7",
+      "id": "5f9c993d511b0edc94e3",
       "source": "Yahoo!スポーツ",
-      "title": "日本ハムが来年3月6日に“創業の地”徳島でオープン戦開催　セ王者・阪神と対戦(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/fbb8b6ae7c583231b677e3ec123df46b2487d04f?source=rss",
-      "article_published_at": "2026-12-18T05:18:47+00:00",
+      "title": "高木豊氏「何やってんだよ！」今季開幕前のブレーク予想裏切る成績の古巣２年目右腕に苦言(日刊スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/58d11b6a564f46448933d119a5a8862d085d0b39?source=rss",
+      "article_published_at": "2026-12-19T05:03:09+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "10825239b7fa74c1",
+      "event_group_key": "13f03daaf6f5c8b4",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -97,7 +101,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/fbb8b6ae7c583231b677e3ec123df46b2487d04f?source=rss"
+        "https://news.yahoo.co.jp/articles/58d11b6a564f46448933d119a5a8862d085d0b39?source=rss"
       ],
       "article_count": 1
     },
@@ -129,45 +133,18 @@
       "article_count": 1
     },
     {
-      "id": "a0fd8ebcc632526b4bfa",
-      "source": "NHK科学・文化",
-      "title": "旅行予約サイト「じゃらん」不審なアクセス検知もサービス再開",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91356",
-      "article_published_at": "2026-12-14T11:37:54+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "b998c8fcbf17715d",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261214de91356"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "e9f18798630fd02e9040",
+      "id": "f65a3cb70a56efefb5ca",
       "source": "SPICE",
-      "title": "内藤哲也に清宮海斗が挑戦！『NOAH “THE NEW YEAR” EVE 2026』大晦日に横浜で開催",
-      "url": "https://spice.eplus.jp/articles/351070",
-      "article_published_at": "2026-12-18T04:16:12+00:00",
+      "title": "Sareee-ISM初の後楽園ホール大会でSareeeが“心友”なつぽいと最後の闘い！　12/28『Sareee-ISM～Chapter XIII～BEYOND THE HORIZON～』対戦カード決定",
+      "url": "https://spice.eplus.jp/articles/351044",
+      "article_published_at": "2026-12-18T15:24:08+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "5877cde18044cafb",
-      "priority": "一般",
-      "participation_scope": "関東現地候補",
+      "event_group_key": "492450638d9d3794",
+      "priority": "スポーツ試合予定",
+      "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -178,21 +155,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351070"
+        "https://spice.eplus.jp/articles/351044"
       ],
       "article_count": 1
     },
     {
-      "id": "4097efc9c046666cd7c6",
+      "id": "a677fa765d42dae0aafd",
       "source": "Yahoo!エンタメ",
-      "title": "安達祐実、舞台の台北公演初日を報告「魅力的な湯婆婆・銭婆を演じられるように頑張ります！」(日刊スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/cf737a927d38e9ac5e5e6af0bf48128007b284b1?source=rss",
-      "article_published_at": "2026-12-18T05:14:48+00:00",
+      "title": "【豊臣兄弟　主な退場者】初回→最終回ロングパス　秀長“土”に還る　秀吉も7年後…総集編は12・29(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/abc3f4ee9b172818a750c93687f60df1f9664493?source=rss",
+      "article_published_at": "2026-12-19T05:05:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "676d184e69d939cf",
+      "event_group_key": "d275b8e58d572e4d",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -205,21 +182,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/cf737a927d38e9ac5e5e6af0bf48128007b284b1?source=rss"
+        "https://news.yahoo.co.jp/articles/abc3f4ee9b172818a750c93687f60df1f9664493?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "ceec14da6dce9d4ed09e",
+      "id": "2d5123b56cba6f81a34a",
       "source": "Yahoo!スポーツ",
-      "title": "【阪神】甲子園でのオープン戦はすべて「無観客」で実施　史上初２軍SGLで広島戦開催(日刊スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/1d5f203572a9da760987f82b80948248859c3ebb?source=rss",
-      "article_published_at": "2026-12-18T05:18:07+00:00",
+      "title": "「えぇえええ！？」「今年一びっくり」元日本代表主将のＪ１長崎加入にSNS沸騰！ Ｘでトレンド１位に「地元凱旋か」「最高」(SOCCER DIGEST Web)",
+      "url": "https://news.yahoo.co.jp/articles/1105533233a2f6e3fb714b8103d2bab1423f8874?source=rss",
+      "article_published_at": "2026-12-19T05:00:00+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
       "confirmed": false,
-      "event_group_key": "dcb8e87e611f1093",
+      "event_group_key": "b7f749e2b5134ef7",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -232,7 +209,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/1d5f203572a9da760987f82b80948248859c3ebb?source=rss"
+        "https://news.yahoo.co.jp/articles/1105533233a2f6e3fb714b8103d2bab1423f8874?source=rss"
       ],
       "article_count": 1
     },
@@ -264,18 +241,18 @@
       "article_count": 1
     },
     {
-      "id": "25dfdf65265ae184410a",
+      "id": "3f45221bce3f84c51b1f",
       "source": "SPICE",
-      "title": "二兎社公演50『見よ、飛行機の高く飛べるを』永井愛の代表作を、本人が初演出　稽古場レポート＆藤野涼子・夏子のコメントが到着",
-      "url": "https://spice.eplus.jp/articles/351337",
-      "article_published_at": "2026-12-18T03:43:48+00:00",
+      "title": "TVアニメ『薬屋のひとりごと』第3期第2クールは2027年4月2日から放送！緊迫の最新15秒PVが解禁",
+      "url": "https://spice.eplus.jp/articles/351370",
+      "article_published_at": "2026-12-18T14:30:00+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "開催後のレポート・振り返り記事のため",
+      "classification_reason": "アニメの通常の新作・放送告知で、イベント情報としての独自性が低いため",
       "confirmed": false,
-      "event_group_key": "618f3e6191301aba",
+      "event_group_key": "e6bde23f35547a6e",
       "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -286,48 +263,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351337"
+        "https://spice.eplus.jp/articles/351370"
       ],
       "article_count": 1
     },
     {
-      "id": "b3676ca5f25fa48d0dc2",
+      "id": "a17791eda2e5f4d69eaf",
       "source": "Yahoo!エンタメ",
-      "title": "中村莟玉、10年ぶり海外公演に意欲「大好きな街」ニューヨークで女方の芸術性を発信(日刊スポーツ)",
-      "url": "https://news.yahoo.co.jp/articles/24ce08542240866df9bd1f2182a4e5f6eed1e66f?source=rss",
-      "article_published_at": "2026-12-18T05:13:02+00:00",
+      "title": "「ゴールデンカムイ」杉元、アシㇼパ、尾形がふわっとジャンプ♪「ジャンフェス」グッズ先行通販スタート！(アニメ！アニメ！)",
+      "url": "https://news.yahoo.co.jp/articles/e684fad05075cc546668d7f4d0a61c2a5b50b880?source=rss",
+      "article_published_at": "2026-12-19T05:00:03+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "2cb42e5e67e7b9c7",
-      "priority": "一般",
-      "participation_scope": "海外開催・日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/24ce08542240866df9bd1f2182a4e5f6eed1e66f?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "6f081cd65785ee7a78a2",
-      "source": "Yahoo!スポーツ",
-      "title": "[SBS杯]静岡ユースの2年生MF庵原進太(富士市立高)が来年の代表入りと高卒プロへ意欲。U-18日本代表戦は「ギラつきながら、点取りたい」(ゲキサカ)",
-      "url": "https://news.yahoo.co.jp/articles/cf1b3150ef273af9a922d9a64a514d72925cccf5?source=rss",
-      "article_published_at": "2026-12-18T05:16:01+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "19467aa1925758e9",
+      "event_group_key": "280ebadf1a44e67a",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -340,7 +290,34 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/cf1b3150ef273af9a922d9a64a514d72925cccf5?source=rss"
+        "https://news.yahoo.co.jp/articles/e684fad05075cc546668d7f4d0a61c2a5b50b880?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "2a64ef49ca28b76d8cc5",
+      "source": "Yahoo!スポーツ",
+      "title": "【サッカー全日本大学選手権】明大が3大会ぶり5度目の優勝！就任2年目の池上寿之監督は初タイトル(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/aeab6ff79da23686a21909d27ea0af907521b6b5?source=rss",
+      "article_published_at": "2026-12-19T04:57:25+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "3ed8ceed0ab3caa5",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/aeab6ff79da23686a21909d27ea0af907521b6b5?source=rss"
       ],
       "article_count": 1
     },
@@ -372,16 +349,16 @@
       "article_count": 1
     },
     {
-      "id": "b8bdee878fc96ff8d48b",
+      "id": "02468dfba33bbab8543a",
       "source": "SPICE",
-      "title": "H ZETTRIO、NHK総合『あさイチ』生出演決定 同日夜はコンサートを開催 クリスマスを朝から夜までH ZETTRIOの音楽で彩る",
-      "url": "https://spice.eplus.jp/articles/351333",
-      "article_published_at": "2026-12-18T03:08:40+00:00",
+      "title": "NONA REEVES、メジャーデビュー30周年記念 RHYMESTERを迎えたツーマンライブ開催決定【コメントあり】",
+      "url": "https://spice.eplus.jp/articles/351352",
+      "article_published_at": "2026-12-18T13:00:00+00:00",
       "event_date": null,
       "status": "対象外",
       "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "3cd037247f62248c",
+      "event_group_key": "39a8683bfe709870",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -394,21 +371,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351333"
+        "https://spice.eplus.jp/articles/351352"
       ],
       "article_count": 1
     },
     {
-      "id": "8fcba34c2c8288b2d8a7",
+      "id": "78095a0bc632b3722445",
       "source": "Yahoo!エンタメ",
-      "title": "HYBE JAPAN、日本発グローバルボーイズバンド育成へ！日韓でオーディションを開催(Kstyle)",
-      "url": "https://news.yahoo.co.jp/articles/fe35151f41be4686e60fb392207e8b399eb7dece?source=rss",
-      "article_published_at": "2026-12-18T05:12:18+00:00",
+      "title": "貴乃花光司氏　妻との現在の関係を赤裸々告白　妻からの呼ばれ方も明かす「メロドラマじゃないんだよ」(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/13663bc09674bdc0e94812e26eb8519886dc0935?source=rss",
+      "article_published_at": "2026-12-19T04:59:12+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "85fbae6f5da507de",
+      "event_group_key": "4df75e1e90d01e6f",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -421,21 +398,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/fe35151f41be4686e60fb392207e8b399eb7dece?source=rss"
+        "https://news.yahoo.co.jp/articles/13663bc09674bdc0e94812e26eb8519886dc0935?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "b9e9a0636c614d320dcd",
+      "id": "e362206a7a3f0c54a5b3",
       "source": "Yahoo!スポーツ",
-      "title": "【ソフトバンク】元巨人のフォレスト・ウィットリーを獲得　背番号は「３２」　来日１年目の今季は開幕ローテ勝ち取るなど１４試合に登板(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/43d2c07506fa03d2897d26c9e051d9860ccd71bb?source=rss",
-      "article_published_at": "2026-12-18T05:11:31+00:00",
+      "title": "川崎ＦＷ小林悠はベンチスタート…現役ラストマッチの柏戦　途中出場でＪ１歴代３位１６年連続得点狙う(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/0f535d10421d3be587aef70ddacbf894fd963087?source=rss",
+      "article_published_at": "2026-12-19T04:55:52+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "db2af3844b9f7da2",
+      "event_group_key": "073036ac3b4bf5d7",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -448,7 +425,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/43d2c07506fa03d2897d26c9e051d9860ccd71bb?source=rss"
+        "https://news.yahoo.co.jp/articles/0f535d10421d3be587aef70ddacbf894fd963087?source=rss"
       ],
       "article_count": 1
     },
@@ -480,16 +457,43 @@
       "article_count": 1
     },
     {
-      "id": "d6a245208b072e719807",
+      "id": "5cc73b0fb7c4bd697580",
       "source": "SPICE",
-      "title": "『少女☆歌劇レヴュースタァライト』シークフェルト音楽学院中等部による単独ライブ『Reflection』＆舞台3作品の一挙上映会開催が決定",
-      "url": "https://spice.eplus.jp/articles/351326",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
+      "title": "ミュージカル『ジャック・ザ・リッパー』が開幕　舞台写真＆木村達成、平間壮一らコメントが到着",
+      "url": "https://spice.eplus.jp/articles/351366",
+      "article_published_at": "2026-12-18T12:09:53+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "f03c8a1d26feb0ea",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351366"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "4524ca710d352e7b3542",
+      "source": "Yahoo!エンタメ",
+      "title": "ディーン・フジオカ　ドラマ撮影を乗り切る原動力はちいかわ「鏡を見ると、ほほえみかけてくる」(東スポWEB)",
+      "url": "https://news.yahoo.co.jp/articles/4b96ad7b04923ec0f23bcf9965da2a236cb2ce45?source=rss",
+      "article_published_at": "2026-12-19T04:55:24+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "5c292f1b052bc84a",
+      "event_group_key": "b525deeee7eb199e",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -502,48 +506,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351326"
+        "https://news.yahoo.co.jp/articles/4b96ad7b04923ec0f23bcf9965da2a236cb2ce45?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "beba90172d508a6ef6f0",
-      "source": "Yahoo!エンタメ",
-      "title": "大沢あかね＆堀未央奈が“ソウルじゃない韓国”へ！話題のニュートロを巡る年末特番が12月29日放送(Kstyle)",
-      "url": "https://news.yahoo.co.jp/articles/2ab5200d98affd4473f5c14304775427904b6d67?source=rss",
-      "article_published_at": "2026-12-18T05:09:18+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "1a679c5f9c56dca8",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/2ab5200d98affd4473f5c14304775427904b6d67?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "5e4d89ae7b26826961d4",
+      "id": "de530a383783ffcb4979",
       "source": "Yahoo!スポーツ",
-      "title": "ジラートがストレートで敗北しグループステージ敗退…初出場でグループ突破ならず【男子世界クラブ選手権】(バレーボールキング)",
-      "url": "https://news.yahoo.co.jp/articles/57db80cf232105c96b3f77af16d414770a5a69f6?source=rss",
-      "article_published_at": "2026-12-18T05:10:00+00:00",
+      "title": "サッカー元日本代表主将の吉田麻也がＪ１長崎に電撃加入「長崎の皆さん、帰ってきたばい」背番号は「３」長崎市出身の３８歳が２００９年以来の日本復帰(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/82d5b55019f29698d05624e98d0637309504ede6?source=rss",
+      "article_published_at": "2026-12-19T04:53:14+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
       "confirmed": false,
-      "event_group_key": "dc0a283de87ff9e4",
+      "event_group_key": "3c7663ad06b85408",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -556,7 +533,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/57db80cf232105c96b3f77af16d414770a5a69f6?source=rss"
+        "https://news.yahoo.co.jp/articles/82d5b55019f29698d05624e98d0637309504ede6?source=rss"
       ],
       "article_count": 1
     },
@@ -588,70 +565,16 @@
       "article_count": 1
     },
     {
-      "id": "9d23e730e5420cf02ca1",
+      "id": "a661173c95abb7e8576f",
       "source": "SPICE",
-      "title": "世界遺産の壮大な映像と名曲がコラボする『サグラダ・ファミリア シンフォニックコンサート』　27年に福岡で開催が決定",
-      "url": "https://spice.eplus.jp/articles/351331",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "2e76224aab2c5876",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351331"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "2dd20702c2188c426bb2",
-      "source": "Yahoo!エンタメ",
-      "title": "西島秀俊×グイ・ルンメイが夫婦役で共演「ディア・ストレンジャー」Netflixで配信(映画ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/0f10fdef66673ebce221b104704c218d347fe310?source=rss",
-      "article_published_at": "2026-12-18T05:06:11+00:00",
+      "title": "変態紳士クラブ、約4年ぶりEP『ZIP ROCK STAR 2』より「OIKAZE」MV公開＆完売公演の機材解放席チケット発売開始",
+      "url": "https://spice.eplus.jp/articles/351355",
+      "article_published_at": "2026-12-18T12:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "e35abe5ca7eaae5b",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/0f10fdef66673ebce221b104704c218d347fe310?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "3a9028c534bb5c2bce55",
-      "source": "Yahoo!スポーツ",
-      "title": "佐藤淑乃が全セット途中出場でストレート勝利！ グループ首位を独走【女子欧州CL】(バレーボールキング)",
-      "url": "https://news.yahoo.co.jp/articles/85ea4dd2549197a7f17b5ee12fe85d1f457a4efe?source=rss",
-      "article_published_at": "2026-12-18T05:00:05+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "試合結果・一般ニュースのため",
-      "confirmed": false,
-      "event_group_key": "048c94b69877e589",
+      "event_group_key": "24060559bcafcb20",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -664,7 +587,61 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/85ea4dd2549197a7f17b5ee12fe85d1f457a4efe?source=rss"
+        "https://spice.eplus.jp/articles/351355"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "3996cc62ce68a4032ad4",
+      "source": "Yahoo!エンタメ",
+      "title": "私立恵比寿中学、ワンマンライブ【FAMIEN 2026】の映像作品を2/3リリース　初回盤には【SOUND OF EBICHU 2026-Band Edition-】も収録(Billboard JAPAN)",
+      "url": "https://news.yahoo.co.jp/articles/3faecbbbfd527c7bdbaa79d75ba04eb3d4b5f8f3?source=rss",
+      "article_published_at": "2026-12-19T04:50:02+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "dcfcb7980bc2994f",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/3faecbbbfd527c7bdbaa79d75ba04eb3d4b5f8f3?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "840d989073ba19da6c09",
+      "source": "Yahoo!スポーツ",
+      "title": "明治大が7戦全勝で大学日本一!!川合、宇水、桒原の4年生3人がゴール、3大会ぶり5度目のインカレ制覇(ゲキサカ)",
+      "url": "https://news.yahoo.co.jp/articles/471aecd1ecd06c4e03fe5976124666810645672b?source=rss",
+      "article_published_at": "2026-12-19T04:53:02+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "a1cb722b63d6785f",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/471aecd1ecd06c4e03fe5976124666810645672b?source=rss"
       ],
       "article_count": 1
     },
@@ -696,16 +673,16 @@
       "article_count": 1
     },
     {
-      "id": "d645760f38404a665d9f",
+      "id": "6e3d741d904d84641ac8",
       "source": "SPICE",
-      "title": "佐藤隆紀、異なるコンセプトでおくる4日間のソロコンサート『Sugary Box ～Amore～/～Party～』が開催",
-      "url": "https://spice.eplus.jp/articles/351330",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
+      "title": "柿喰う客20周年最終公演『残像だ』が開幕　舞台写真＆中屋敷法仁のコメントが到着",
+      "url": "https://spice.eplus.jp/articles/351364",
+      "article_published_at": "2026-12-18T11:48:24+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "e3df439ba4fa5619",
+      "event_group_key": "0eaf66fc85942e6a",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -718,21 +695,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351330"
+        "https://spice.eplus.jp/articles/351364"
       ],
       "article_count": 1
     },
     {
-      "id": "5ce650b951b9e8303411",
+      "id": "11f0c983677a19be1a74",
       "source": "Yahoo!エンタメ",
-      "title": "yoowa「GARDEN」本日開幕、大月リコ「劇場という庭にどんな景色が広がっていくか楽しみ」(ステージナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/eb6bb4a99228e9e6d2c51ab336346de5f98be938?source=rss",
-      "article_published_at": "2026-12-18T05:05:11+00:00",
+      "title": "「テニスの王子様」原作・アニメ・ミュージカル合同イベント、LaLa arena TOKYO-BAYで開催(ステージナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/1b8c2aa74147d82635007f87d9df26a5ae0de415?source=rss",
+      "article_published_at": "2026-12-19T04:40:18+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "14e746a76bd336d6",
+      "event_group_key": "b983419fe1a0c3d1",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -745,34 +722,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/eb6bb4a99228e9e6d2c51ab336346de5f98be938?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "49cbddb571dde3da17e0",
-      "source": "Yahoo!スポーツ",
-      "title": "【ＮＢＡ】八村塁が電撃移籍したナゲッツがホークスに痛恨逆転負け　八村は出場せず(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/c47e5eb7c07730c697d9fa9c2ce8889971d59def?source=rss",
-      "article_published_at": "2026-12-18T04:48:11+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "c0527c6655801213",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/c47e5eb7c07730c697d9fa9c2ce8889971d59def?source=rss"
+        "https://news.yahoo.co.jp/articles/1b8c2aa74147d82635007f87d9df26a5ae0de415?source=rss"
       ],
       "article_count": 1
     },
@@ -804,43 +754,16 @@
       "article_count": 1
     },
     {
-      "id": "ed6176f9282d08fe22bd",
+      "id": "674a491de34bce0ee9c2",
       "source": "SPICE",
-      "title": "大倉孝二とブルー＆スカイのユニット・ジョンソン＆ジャクソン　5年ぶりの新作公演を27年に上演",
-      "url": "https://spice.eplus.jp/articles/351329",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
+      "title": "エルスウェア紀行、新曲「サンタがきた！」が配信リリース決定＆東武宇都宮百貨店にて一般配信に先駆けた館内放送も実施",
+      "url": "https://spice.eplus.jp/articles/351346",
+      "article_published_at": "2026-12-18T11:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "52d4972907ed9d33",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351329"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "bfeba91fa415fde80ea4",
-      "source": "Yahoo!エンタメ",
-      "title": "Mrs. GREEN APPLE・大森元貴の未公開シーン、20日『日曜日の初耳学』で放送へ(オリコン)",
-      "url": "https://news.yahoo.co.jp/articles/d9b2f7c203c054bf18293d1c1f702a5a211d0158?source=rss",
-      "article_published_at": "2026-12-18T05:05:09+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "b127f1b45dc2a18a",
+      "event_group_key": "64483af5e05d7bb3",
       "priority": "一般",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
@@ -853,21 +776,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/d9b2f7c203c054bf18293d1c1f702a5a211d0158?source=rss"
+        "https://spice.eplus.jp/articles/351346"
       ],
       "article_count": 1
     },
     {
-      "id": "91e9bad794b2f7169c57",
-      "source": "SPICE",
-      "title": "BLANKEY JET CITY、バンド最後のパフォーマンスの舞台として選んだ『FUJI ROCK FESTIVAL’00』でのライブをノーカット上映",
-      "url": "https://spice.eplus.jp/articles/351325",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
+      "id": "9efca1964b9cbc7961d8",
+      "source": "Yahoo!エンタメ",
+      "title": "「テニスの王子様」原作・アニメ・ミュージカルが一体となる大規模合同イベント開催(コミックナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/2553efc12a551d7a1c67a35bdf8a9b7cb23f7b78?source=rss",
+      "article_published_at": "2026-12-19T04:40:10+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "f76e98ff10706742",
+      "event_group_key": "088a4f538d5ee1ce",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -880,21 +803,75 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351325"
+        "https://news.yahoo.co.jp/articles/2553efc12a551d7a1c67a35bdf8a9b7cb23f7b78?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "f29005b57dbbb7ab7dd3",
-      "source": "Yahoo!エンタメ",
-      "title": "YOSHIKI、落合陽一との対談を12/18にYOSHIKI CHANNELで生放送決定(Billboard JAPAN)",
-      "url": "https://news.yahoo.co.jp/articles/bafa857a90cabae5b14e72ee7b934a9f2b3a7681?source=rss",
-      "article_published_at": "2026-12-18T05:05:04+00:00",
+      "id": "27162d5de8737c4b47cf",
+      "source": "SPICE",
+      "title": "LACCO TOWER主催ロックフェス『I ROCKS 2027』全23組の出演アーティスト＆日割りを公開 チケットのオフィシャル先行受付も開始",
+      "url": "https://spice.eplus.jp/articles/351322",
+      "article_published_at": "2026-12-18T11:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "8f391c6cdc948d96",
+      "event_group_key": "00a345d805bed4d6",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351322"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "d8da7a2c97de1fe2d797",
+      "source": "Yahoo!エンタメ",
+      "title": "『テニスの王子様』原作・アニメ・ミュージカル合同イベント開催　2027年7月に千葉で3日間(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/5de9bf67b39d990c110f3d4e600f7a6c3483a15b?source=rss",
+      "article_published_at": "2026-12-19T04:40:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "9cceaffb7a79136c",
+      "priority": "一般",
+      "participation_scope": "関東現地候補",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/5de9bf67b39d990c110f3d4e600f7a6c3483a15b?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "bda6d780848cd2423574",
+      "source": "SPICE",
+      "title": "J-R&Bシンガー・HIKKAのTVアニメ『ブレス』EDテーマ「New Page」が配信リリース決定",
+      "url": "https://spice.eplus.jp/articles/351357",
+      "article_published_at": "2026-12-18T09:37:06+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "97b63cdac0f2918f",
       "priority": "一般",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
@@ -907,48 +884,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/bafa857a90cabae5b14e72ee7b934a9f2b3a7681?source=rss"
+        "https://spice.eplus.jp/articles/351357"
       ],
       "article_count": 1
     },
     {
-      "id": "abfadd4795210f38c47c",
-      "source": "SPICE",
-      "title": "BEAMS 50th ANNIVERSARY FES.『BEAMS PARK』スペシャルサイトを公開　『BEAMS FLEA MARKET』先行入場チケットの先着先行販売も開始",
-      "url": "https://spice.eplus.jp/articles/351324",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "edb71adda118d676",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351324"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "d99bff98941440268e68",
+      "id": "3c1cb7846468ea069112",
       "source": "Yahoo!エンタメ",
-      "title": "田村真子アナ「ラヴィット！」生放送中に号泣　声震わせ…川島明がフォロー「人のために泣ける女」(スポニチアネックス)",
-      "url": "https://news.yahoo.co.jp/articles/5ee1516a3028a3f05f754569614c6026d988adc4?source=rss",
-      "article_published_at": "2026-12-18T05:02:07+00:00",
+      "title": "河合郁人「サタデーファンキーズ」MC降板 配信中の動画は21日15時まで コンプライアンス違反で契約解除(モデルプレス)",
+      "url": "https://news.yahoo.co.jp/articles/20fd4289fc2b51d11705ffb2008e535720f49444?source=rss",
+      "article_published_at": "2026-12-19T04:38:57+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "46eaaa6197565e44",
+      "event_group_key": "f620dc03d077d06e",
       "priority": "一般",
       "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
@@ -961,183 +911,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/5ee1516a3028a3f05f754569614c6026d988adc4?source=rss"
+        "https://news.yahoo.co.jp/articles/20fd4289fc2b51d11705ffb2008e535720f49444?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "de7d88bc9721ca5674c0",
+      "id": "0fcb90a7cdf6f879ea15",
       "source": "SPICE",
-      "title": "『ACO CHiLL CAMP 2027』5/15、16に静岡県御殿場市「富士山樹空の森」で開催",
-      "url": "https://spice.eplus.jp/articles/351318",
-      "article_published_at": "2026-12-18T03:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "951392ba39fd6d0a",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351318"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "cdc26414ecfe3347d9af",
-      "source": "Yahoo!エンタメ",
-      "title": "『ONE PIECE』最新刊が予約段階で首位！ しげの秀一「公道最速シリーズ」最新作『昴と彗星』も急浮上(ふたまん＋)",
-      "url": "https://news.yahoo.co.jp/articles/11c16c7e40669c97d62e5ab6052c45a0b7b09f50?source=rss",
-      "article_published_at": "2026-12-18T05:00:33+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
-      "confirmed": false,
-      "event_group_key": "44c3c778ffe68b35",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/11c16c7e40669c97d62e5ab6052c45a0b7b09f50?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "ee08cbcd1559f2866935",
-      "source": "SPICE",
-      "title": "中村橋之助、中村莟玉、市川染五郎、尾上辰之助、市川團子『新春浅草歌舞伎』メンバーが集結　『歌舞伎家話 第50回』生配信が決定",
-      "url": "https://spice.eplus.jp/articles/351298",
-      "article_published_at": "2026-12-17T20:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "cdccdf3f625424de",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351298"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "2bc3e920914c05c460a4",
-      "source": "Yahoo!エンタメ",
-      "title": "HYBE日本法人がバンドオーディション　韓日6地域で開催へ(聯合ニュース)",
-      "url": "https://news.yahoo.co.jp/articles/400a92eec643faffa0368242b5800f1f77676604?source=rss",
-      "article_published_at": "2026-12-18T05:00:26+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "dbbbfde1b1db96de",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/400a92eec643faffa0368242b5800f1f77676604?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "636e5deb3ef9f67cf00a",
-      "source": "SPICE",
-      "title": "ジャイアンツ丸佳浩＆岸田行倫に加えてブルージェイズ岡本和真も出演！ 球界秘話満載の『新春スペシャルトークショー』1/10開催",
-      "url": "https://spice.eplus.jp/articles/351281",
-      "article_published_at": "2026-12-17T13:44:55+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "aafdc9a4cfe990c3",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351281"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "85de21df423818e3b717",
-      "source": "Yahoo!エンタメ",
-      "title": "中国ドラマ「三国志」唐人影視が放つミステリー時代劇「錦嚢風月譚」FODで独占配信決定(映画ナタリー)",
-      "url": "https://news.yahoo.co.jp/articles/acc1d8845e4d204623ba7373de580f963241bf42?source=rss",
-      "article_published_at": "2026-12-18T05:00:12+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "60e6bbf14790c83a",
-      "priority": "一般",
-      "participation_scope": "日本からの視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/acc1d8845e4d204623ba7373de580f963241bf42?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "44688fe007b5121d84d4",
-      "source": "Yahoo!エンタメ",
-      "title": "2PM、3年ぶりの完全体コンサートが劇場公開！ 「2PM Concert “THE RETURN” in Cinemas」2027年2月5日公開決定＆ポスター、予告披露(映画.com)",
-      "url": "https://news.yahoo.co.jp/articles/043b831418027b8f2407b7b283245fd3b74be7f4?source=rss",
-      "article_published_at": "2026-12-18T05:00:00+00:00",
+      "title": "角野隼斗、『第77回NHK紅白歌合戦』出場決定 スペシャルバンドを率いて坂本冬美・King & Princeと共演、元日には『ウィーン・フィル ニューイヤーコンサート』生出演も",
+      "url": "https://spice.eplus.jp/articles/351356",
+      "article_published_at": "2026-12-18T09:30:00+00:00",
       "event_date": null,
       "status": "対象外",
       "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
       "confirmed": false,
-      "event_group_key": "acb55f335310984e",
+      "event_group_key": "b37fbe411f86bd07",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -1150,23 +938,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/043b831418027b8f2407b7b283245fd3b74be7f4?source=rss"
+        "https://spice.eplus.jp/articles/351356"
       ],
       "article_count": 1
     },
     {
-      "id": "7f23132c53a7eaf33abd",
+      "id": "74fae4888dd2ab8c015c",
       "source": "Yahoo!エンタメ",
-      "title": "2PM、3年ぶり再集結ライブが映画化　日本版ポスターと予告編が到着(ぴあ)",
-      "url": "https://news.yahoo.co.jp/articles/4fe0b9b5158bd5bda4d0c0add08de0ff912ec179?source=rss",
-      "article_published_at": "2026-12-18T05:00:00+00:00",
+      "title": "新作アニメ『新こち亀』2027年4月放送決定　両さんがマグロ養殖に挑戦、“マグロランド”もオープン(KAI-YOU)",
+      "url": "https://news.yahoo.co.jp/articles/4a0451b77722361efa0c4efb9dad28df906f5036?source=rss",
+      "article_published_at": "2026-12-19T04:30:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "36a99f48a4c6129b",
+      "event_group_key": "e4ed88ada3384995",
       "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -1177,21 +965,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/4fe0b9b5158bd5bda4d0c0add08de0ff912ec179?source=rss"
+        "https://news.yahoo.co.jp/articles/4a0451b77722361efa0c4efb9dad28df906f5036?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "178b2cac867bbde7ce73",
+      "id": "284262f156373dc95bc0",
       "source": "Yahoo!エンタメ",
-      "title": "「鉄槌教師」の4人が再集結！キム・ムヨル＆イ・ソンミン＆チン・ギジュ＆Block BのP․O、2027年2月に大阪ファンミ開催決定(Kstyle)",
-      "url": "https://news.yahoo.co.jp/articles/2bbd998918605885a189818e54e10ae6274213ed?source=rss",
-      "article_published_at": "2026-12-18T04:54:19+00:00",
+      "title": "武井壮、“お遊戯会で主演”幼少期の写真を公開　来年は大河ドラマ『逆賊の幕臣』に出演「またお芝居し始めたのもなんだか不思議なご縁だね」(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/c04d4d8c1134ed19e25c42272699aaec25061f16?source=rss",
+      "article_published_at": "2026-12-19T04:25:00+00:00",
       "event_date": null,
       "status": "対象外",
-      "classification_reason": "コアなファン向けのイベント告知のため",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "0dfb8bebe48ed14a",
+      "event_group_key": "52b7694c24678859",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -1204,21 +992,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/2bbd998918605885a189818e54e10ae6274213ed?source=rss"
+        "https://news.yahoo.co.jp/articles/c04d4d8c1134ed19e25c42272699aaec25061f16?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "8adb87dd4bdea96578be",
+      "id": "14d5d6d211b9e4ddcd7a",
       "source": "Yahoo!エンタメ",
-      "title": "EXILE AKIRA自身初の単独日本武道館公演、27年6月開催決定！(クランクイン！)",
-      "url": "https://news.yahoo.co.jp/articles/aaa8b23aef7372cb5856f08d8271b53e4aa8dfc2?source=rss",
-      "article_published_at": "2026-12-18T04:53:00+00:00",
+      "title": "紅白初出場のキュースト・川本笑瑠に「サプライズも大成功」とき宣・小泉遥香が祝福「優しさに感動！！」「泣けてきた」(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/5533bdc6c9b977a8120fe8cad2c66cb041714610?source=rss",
+      "article_published_at": "2026-12-19T04:20:54+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "42355a694794307f",
+      "event_group_key": "414303276aa93685",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -1231,34 +1019,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/aaa8b23aef7372cb5856f08d8271b53e4aa8dfc2?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "a095b8097ac192996cfd",
-      "source": "Yahoo!エンタメ",
-      "title": "DCヒーローとヴィランが集結する対戦格闘ゲーム「インジャスティス3」2027年4月27日発売決定！　パッケージ版予約開始(GAME Watch)",
-      "url": "https://news.yahoo.co.jp/articles/b340e0d09af014b21a6384f6d3d15942b4200fc6?source=rss",
-      "article_published_at": "2026-12-18T04:51:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "c9503361d5a5fc95",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/b340e0d09af014b21a6384f6d3d15942b4200fc6?source=rss"
+        "https://news.yahoo.co.jp/articles/5533bdc6c9b977a8120fe8cad2c66cb041714610?source=rss"
       ],
       "article_count": 1
     }
