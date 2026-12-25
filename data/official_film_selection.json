@@ -1,41 +1,8 @@
 {
   "data_kind": "conservative_official_film_selection",
-  "generated_at": "2026-12-24T15:02:14+09:00",
+  "generated_at": "2026-12-25T14:57:59+09:00",
   "policy": "題名の知名度を推定せず、国内公式公開日・鮮度・重複・明示的な重要度根拠・編集承認が揃うまで掲載しない。",
   "items": [
-    {
-      "id": "film-1f0c5ae3b2c90314af",
-      "name": "キャット・イン・ザ・ハット",
-      "category": "映画",
-      "date": "2026-12-25",
-      "end": "2026-12-25",
-      "time": null,
-      "place": "日本国内の劇場（上映館未確認）",
-      "access": "上映館・時刻・チケットは未確認",
-      "official_url": "https://www.warnerbros.co.jp/movie/",
-      "source_page_url": "https://www.warnerbros.co.jp/movie/",
-      "source_type": "ワーナー・ブラザース公式映画公開予定",
-      "status": "要確認",
-      "publishable": false,
-      "verification": {
-        "status": "unverified",
-        "japan_theatrical_release_date": "official_lineup_candidate",
-        "showtimes": null,
-        "editorial_importance": null
-      },
-      "selection": {
-        "status": "保留",
-        "publishable": false,
-        "reasons": [
-          "主要作品／意外な発見の判定が明示されていない",
-          "重要度の公式根拠が許可された形式で記録されていない",
-          "重要度根拠が候補と同じ公式公開予定ページで確認できない",
-          "重要度根拠の確認日が古い、未来日、または不明",
-          "編集上の承認がない"
-        ],
-        "basis": null
-      }
-    },
     {
       "id": "film-e0b5dc9e1e0450d19e",
       "name": "映画 九条の大罪",

@@ -1,6 +1,6 @@
 {
   "data_kind": "unverified_official_japanese_film_release_candidates",
-  "generated_at": "2026-12-24T15:02:14+09:00",
+  "generated_at": "2026-12-25T14:57:59+09:00",
   "source_reports": [
     {
       "source": "東宝",
@@ -12,31 +12,10 @@
       "source": "ワーナー・ブラザース",
       "url": "https://www.warnerbros.co.jp/movie/",
       "status": "ok",
-      "extracted_count": 6
+      "extracted_count": 5
     }
   ],
   "items": [
-    {
-      "id": "film-1f0c5ae3b2c90314af",
-      "name": "キャット・イン・ザ・ハット",
-      "category": "映画",
-      "date": "2026-12-25",
-      "end": "2026-12-25",
-      "time": null,
-      "place": "日本国内の劇場（上映館未確認）",
-      "access": "上映館・時刻・チケットは未確認",
-      "official_url": "https://www.warnerbros.co.jp/movie/",
-      "source_page_url": "https://www.warnerbros.co.jp/movie/",
-      "source_type": "ワーナー・ブラザース公式映画公開予定",
-      "status": "要確認",
-      "publishable": false,
-      "verification": {
-        "status": "unverified",
-        "japan_theatrical_release_date": "official_lineup_candidate",
-        "showtimes": null,
-        "editorial_importance": null
-      }
-    },
     {
       "id": "film-e0b5dc9e1e0450d19e",
       "name": "映画 九条の大罪",
