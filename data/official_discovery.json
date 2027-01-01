@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T00:00:00+09:00",
+  "generated_at": "2027-01-01T00:00:00+09:00",
   "data_kind": "official_unverified_schedule_leads",
   "message": "公式ページから取得した予定候補ですが、検証完了まで確定イベント一覧には掲載しません。",
   "source_count": 4,
-  "successful_sources": 4,
-  "source_errors": [],
-  "source_reports": [
+  "successful_sources": 3,
+  "source_errors": [
     {
-      "status": "empty",
-      "extracted_count": 0,
       "source": "JFA",
-      "url": "https://www.jfa.jp/samuraiblue/schedule_result/2026.html"
-    },
+      "url": "https://www.jfa.jp/samuraiblue/schedule_result/2028.html",
+      "error_type": "HTTPError"
+    }
+  ],
+  "source_reports": [
     {
       "status": "ok",
       "extracted_count": 7,
@@ -19,16 +19,23 @@
       "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
     },
     {
-      "status": "ok",
-      "extracted_count": 4,
-      "source": "NAOJ",
-      "url": "https://www.nao.ac.jp/astro/sky/2026/12.html"
+      "source": "JFA",
+      "url": "https://www.jfa.jp/samuraiblue/schedule_result/2028.html",
+      "status": "fetch_error",
+      "extracted_count": 0,
+      "error_type": "HTTPError"
     },
     {
       "status": "ok",
       "extracted_count": 4,
       "source": "NAOJ",
       "url": "https://www.nao.ac.jp/astro/sky/2027/01.html"
+    },
+    {
+      "status": "ok",
+      "extracted_count": 5,
+      "source": "NAOJ",
+      "url": "https://www.nao.ac.jp/astro/sky/2027/02.html"
     }
   ],
   "has_parse_errors": false,
@@ -232,14 +239,14 @@
       "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
     },
     {
-      "id": "naoj-7757405313368dfc",
-      "name": "しぶんぎ座流星群が極大",
+      "id": "naoj-a3ec8f8618380ed1",
+      "name": "火星が留",
       "category": "天文・自然",
-      "date": "2027-01-04",
-      "end": "2027-01-04",
-      "time": "12時頃",
+      "date": "2027-01-12",
+      "end": "2027-01-12",
+      "time": null,
       "place": "東京の星空（国立天文台公式ページ）",
-      "access": "金星が西方最大離角 / 12時頃、しぶんぎ座流星群が極大（見頃は4日未明。1時間に15～20個程度。月の条件は良い。流星数は当たり外れが大きい）",
+      "access": "火星が留",
       "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
       "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
       "source_type": "国立天文台ほしぞら情報",
@@ -254,16 +261,104 @@
       "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
     },
     {
-      "id": "naoj-a3ec8f8618380ed1",
-      "name": "火星が留",
+      "id": "naoj-0ddec4144eb38c7f",
+      "name": "水星が東方最大離角",
       "category": "天文・自然",
-      "date": "2027-01-12",
-      "end": "2027-01-12",
+      "date": "2027-02-03",
+      "end": "2027-02-03",
       "time": null,
       "place": "東京の星空（国立天文台公式ページ）",
-      "access": "火星が留",
-      "official_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
-      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/01.html",
+      "access": "節分 / 水星が東方最大離角",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-5299d23bdfa76c00",
+      "name": "金環日食",
+      "category": "天文・自然",
+      "date": "2027-02-07",
+      "end": "2027-02-07",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "新月 / 金環日食（日本では見られない） 参照： 日食各地予報",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-98d0927c799fc4aa",
+      "name": "天王星が留",
+      "category": "天文・自然",
+      "date": "2027-02-08",
+      "end": "2027-02-08",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "天王星が留",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-99027ba4a57ff9e6",
+      "name": "水星が留",
+      "category": "天文・自然",
+      "date": "2027-02-09",
+      "end": "2027-02-09",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "水星が留",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_type": "国立天文台ほしぞら情報",
+      "source_checked_on": null,
+      "status": "要確認",
+      "publishable": false,
+      "verification": {
+        "status": "unverified",
+        "observation_condition_in_japan": null,
+        "cancellation_status": "not_applicable"
+      },
+      "reason": "国立天文台の月間カレンダーにある天文現象。日本での観測条件・見頃を確認するまで掲載しない。"
+    },
+    {
+      "id": "naoj-279cf8c8428c1eb2",
+      "name": "水星が内合",
+      "category": "天文・自然",
+      "date": "2027-02-19",
+      "end": "2027-02-19",
+      "time": null,
+      "place": "東京の星空（国立天文台公式ページ）",
+      "access": "雨水（太陽黄経330度） / 水星が内合",
+      "official_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
+      "source_page_url": "https://www.nao.ac.jp/astro/sky/2027/02.html",
       "source_type": "国立天文台ほしぞら情報",
       "source_checked_on": null,
       "status": "要確認",
