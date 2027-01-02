@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:51:36+00:00",
+  "updated_at": "2027-01-02T06:09:10+00:00",
   "data_kind": "classified_unverified_news_leads",
   "message": "記事の公開日はイベント開催日ではありません。開催日時と日本での視聴・参加方法を公式情報で確認するまで、確定イベント一覧には掲載しません。",
   "successful_sources": 7,
@@ -15,22 +15,22 @@
     }
   ],
   "classification_counts": {
-    "推薦候補": 0,
-    "要確認": 23,
+    "推薦候補": 1,
+    "要確認": 20,
     "対象外": 6
   },
   "items": [
     {
-      "id": "40aec88b9124295ca081",
+      "id": "79f7edaf64f8d8ee0664",
       "source": "SPICE",
-      "title": "ぶいすぽっ!、初となる全国キャラバンを通じ過去最大のステージ GMOアリーナさいたま『ぶいすぽっ!フェス 2027』開催決定",
-      "url": "https://spice.eplus.jp/articles/351678",
-      "article_published_at": "2027-01-01T04:30:00+00:00",
+      "title": "柴咲コウ、音楽活動25周年の夏に横浜・大阪・東京Billboard Live公演開催",
+      "url": "https://spice.eplus.jp/articles/351686",
+      "article_published_at": "2027-01-02T03:28:02+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "e386a27846202a2b",
+      "event_group_key": "9e75046725653f16",
       "priority": "一般",
       "participation_scope": "関東現地候補",
       "verification": {
@@ -43,21 +43,48 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351678"
+        "https://spice.eplus.jp/articles/351686"
       ],
       "article_count": 1
     },
     {
-      "id": "21147d45a6839fcc8495",
+      "id": "a7b7bb489d174c9d7c5f",
       "source": "Yahoo!エンタメ",
-      "title": "Mrs. GREEN APPLE、フェーズ2開幕からの5年を振り返るスペシャル映像「Variety 〜Every Shade of Us〜」公開 貴重なオフショット多数(モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/1fb6dc455b9933b05ff12491d0e356a0a2cf1e16?source=rss",
-      "article_published_at": "2027-01-01T06:21:29+00:00",
+      "title": "「ハマりすぎてて意外」スカジャンに金属バットで〝激変〟桜田ひよりに驚きの声「ひよちゃんかっけえ」主演ドラマショット(西スポWEB OTTO!)",
+      "url": "https://news.yahoo.co.jp/articles/011706191fcff3991ad85a791130220d065fdb60?source=rss",
+      "article_published_at": "2027-01-02T06:00:17+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
+      "confirmed": false,
+      "event_group_key": "330c6c4b61da34f9",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/011706191fcff3991ad85a791130220d065fdb60?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "eeea791a844f28a060b3",
+      "source": "Yahoo!スポーツ",
+      "title": "【箱根駅伝】大会を襲った強風と寒さ　1区は異例のスローペース、選手が緊急搬送　影響相次ぐ(スポニチアネックス)",
+      "url": "https://news.yahoo.co.jp/articles/b2d739ae6c8445cef75070d4e4c7b06888e37294?source=rss",
+      "article_published_at": "2027-01-02T06:05:56+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "25715afb95ed5587",
+      "event_group_key": "6adcad2df409c540",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -70,34 +97,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/1fb6dc455b9933b05ff12491d0e356a0a2cf1e16?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "98ebda2ddf8baefc4436",
-      "source": "Yahoo!スポーツ",
-      "title": "ニルス・ニールセンが語る「別れ」と「信頼」。なでしこジャパン前監督が選手に託した未来への言葉＜RS of the Year 2026＞(REAL SPORTS)",
-      "url": "https://news.yahoo.co.jp/articles/a127458d49dc8a13e0ff4d4398e0e9a7ebf646c0?source=rss",
-      "article_published_at": "2027-01-01T06:50:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "b45ecb59e72c6629",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/a127458d49dc8a13e0ff4d4398e0e9a7ebf646c0?source=rss"
+        "https://news.yahoo.co.jp/articles/b2d739ae6c8445cef75070d4e4c7b06888e37294?source=rss"
       ],
       "article_count": 1
     },
@@ -129,16 +129,16 @@
       "article_count": 1
     },
     {
-      "id": "b850df9991349c891e03",
+      "id": "3e45f3c237ec74705d27",
       "source": "SPICE",
-      "title": "ACIDMANが主催するロックフェス『SAITAMA ROCK FESTIVAL SAI 2027』　5年ぶり3度目の開催が決定",
-      "url": "https://spice.eplus.jp/articles/351667",
-      "article_published_at": "2027-01-01T03:00:00+00:00",
+      "title": "『超宇宙刑事ギャバン インフィニティ』 ヒーローショーシリーズ第4弾開催決定、6人の素顔の戦士が集結",
+      "url": "https://spice.eplus.jp/articles/351685",
+      "article_published_at": "2027-01-02T01:44:54+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "0afe1dc9fc0ac7a3",
+      "event_group_key": "dcf182ed5266abb8",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -151,21 +151,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351667"
+        "https://spice.eplus.jp/articles/351685"
       ],
       "article_count": 1
     },
     {
-      "id": "dedc9a20d120d3aac6e9",
+      "id": "87ee35bea2d3242f2c8b",
       "source": "Yahoo!エンタメ",
-      "title": "バレーボール・元日本代表の佐藤あり紗さん、結婚を発表　新たな姓も公表　今後の活動は「【 佐藤あり紗 】 で、おこなっていきます」(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/8e7a40cbaab411402aece3e521ccf60a1cb5f166?source=rss",
-      "article_published_at": "2027-01-01T06:19:39+00:00",
+      "title": "Netflixで2026年に人気を集めた映画とドラマは？　「ONE PIECE」など20本(映画.com)",
+      "url": "https://news.yahoo.co.jp/articles/0d1409e451f099e20a626c3e9441e1e792cdea82?source=rss",
+      "article_published_at": "2027-01-02T06:00:00+00:00",
       "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "status": "対象外",
+      "classification_reason": "イベント開催を示す情報が不足しているため",
       "confirmed": false,
-      "event_group_key": "4c21cbcb0ae8d6e6",
+      "event_group_key": "eec206fef5065243",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -178,21 +178,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/8e7a40cbaab411402aece3e521ccf60a1cb5f166?source=rss"
+        "https://news.yahoo.co.jp/articles/0d1409e451f099e20a626c3e9441e1e792cdea82?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "110d60fa0fb0ae0978ae",
+      "id": "9b9f9af1fd5b5a8138d3",
       "source": "Yahoo!スポーツ",
-      "title": "【バレー】宮部藍梨　２０２７年は「チャレンジ」、大学時代に過ごしたミネソタで米プロリーグ参戦、ロス五輪切符取りへ日本代表では「潤滑油」に(スポーツ報知)",
-      "url": "https://news.yahoo.co.jp/articles/8a038a13214af79aa569a2083a40fdf3ddbde94f?source=rss",
-      "article_published_at": "2027-01-01T06:30:07+00:00",
+      "title": "【阪神】担当記者が開幕スタメン大胆予想　４番以降は大きく刷新　怪力外国人、FA組は(日刊スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/6d5383a470d6138d5b7c54f3827fb26397d43f80?source=rss",
+      "article_published_at": "2027-01-02T06:00:01+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "f9d5d6f5433aeccb",
+      "event_group_key": "4b99c93eb4452bc1",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -205,7 +205,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/8a038a13214af79aa569a2083a40fdf3ddbde94f?source=rss"
+        "https://news.yahoo.co.jp/articles/6d5383a470d6138d5b7c54f3827fb26397d43f80?source=rss"
       ],
       "article_count": 1
     },
@@ -237,16 +237,16 @@
       "article_count": 1
     },
     {
-      "id": "e9d1d6e089c376fab0a7",
+      "id": "d123417956b97793fa35",
       "source": "SPICE",
-      "title": "2.5次元アイドルグループ\"クロノヴァ\"、大阪・東京でライブツアー『Chrono Reverse Live Tour FRONTIEЯ』開催決定",
-      "url": "https://spice.eplus.jp/articles/351677",
-      "article_published_at": "2027-01-01T03:00:00+00:00",
+      "title": "Awich、オーケストラとの共演『RedBull Symphonic』横浜公演のライブ映像を無料公開",
+      "url": "https://spice.eplus.jp/articles/351618",
+      "article_published_at": "2027-01-01T14:30:00+00:00",
       "event_date": null,
-      "status": "対象外",
-      "classification_reason": "コアファン向けの2.5次元・若者向け舞台のため",
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "9771c58d05f4a2e0",
+      "event_group_key": "ffef4480ae4e5ae0",
       "priority": "一般",
       "participation_scope": "関東現地候補",
       "verification": {
@@ -259,23 +259,23 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://spice.eplus.jp/articles/351677"
+        "https://spice.eplus.jp/articles/351618"
       ],
       "article_count": 1
     },
     {
-      "id": "931c57287689b03140f7",
+      "id": "2b6d2190c62d862350fb",
       "source": "Yahoo!エンタメ",
-      "title": "原日出子、持ち寄り料理で忘年会開催「素敵なご近所飲み会ですね」「豪華なお料理ばかり」の声(モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/8457143384ac108e74c4ae75cbd7e3ecfc0d17d5?source=rss",
-      "article_published_at": "2027-01-01T06:14:14+00:00",
+      "title": "Snow Man佐久間大介、今夜放送『それスノ』特番欠席もアピール「メンバーがめっちゃ頑張ってます!!!!!!!!」(オリコン)",
+      "url": "https://news.yahoo.co.jp/articles/153a5ab7005ff8272f6bc1110972678338b9aec2?source=rss",
+      "article_published_at": "2027-01-02T05:56:15+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "26e7114cee21d942",
+      "event_group_key": "3b2c9817cb5e1a4f",
       "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
+      "participation_scope": "日本からの視聴方法を要確認",
       "verification": {
         "status": "unverified",
         "official_url": null,
@@ -286,21 +286,21 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/8457143384ac108e74c4ae75cbd7e3ecfc0d17d5?source=rss"
+        "https://news.yahoo.co.jp/articles/153a5ab7005ff8272f6bc1110972678338b9aec2?source=rss"
       ],
       "article_count": 1
     },
     {
-      "id": "519fec7ecfa73116471d",
+      "id": "62eed49251261450534a",
       "source": "Yahoo!スポーツ",
-      "title": "新年早々バレー界で相次ぐ幸せ報告　第1子誕生の山内晶大に続き…リオ五輪代表女子も「結婚しました」(THE ANSWER)",
-      "url": "https://news.yahoo.co.jp/articles/9734dc677ea9cc8abbfdec4b61d5c39b5b66c715?source=rss",
-      "article_published_at": "2027-01-01T06:21:56+00:00",
+      "title": "帝京大可児が初のベスト８進出！　世代別代表のFW高田憲慎が今大会初得点「うれしいけど…」(サンケイスポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/21271f02ea759881040fd142775cb376534e4f71?source=rss",
+      "article_published_at": "2027-01-02T05:51:05+00:00",
       "event_date": null,
       "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "152a7bfc5212ffc8",
+      "event_group_key": "f6d59b160a4b56b1",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -313,7 +313,7 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/9734dc677ea9cc8abbfdec4b61d5c39b5b66c715?source=rss"
+        "https://news.yahoo.co.jp/articles/21271f02ea759881040fd142775cb376534e4f71?source=rss"
       ],
       "article_count": 1
     },
@@ -345,43 +345,43 @@
       "article_count": 1
     },
     {
-      "id": "1e03f5a97083c9823e45",
+      "id": "3e7aee1cf72c39abb1c8",
       "source": "SPICE",
-      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアー開催決定",
-      "url": "https://spice.eplus.jp/articles/351630",
-      "article_published_at": "2027-01-01T03:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "cd19441cf507a8af",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351630"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c6757db112cbf400eb77",
-      "source": "Yahoo!スポーツ",
-      "title": "Aシードの佐賀工、3大会ぶりに8強進出　高鍋との九州対決を12―7で競り勝つ【全国高校ラグビー大会】(西スポWEB OTTO!)",
-      "url": "https://news.yahoo.co.jp/articles/f3791cce0bd90dac571514a6d57ebd48dbe0bee3?source=rss",
-      "article_published_at": "2027-01-01T06:19:57+00:00",
+      "title": "44MAGNUM、12年ぶりの書き下ろし新曲「Higher! Higher!」配信リリース決定　新アー写＆ジャケ写も公開",
+      "url": "https://spice.eplus.jp/articles/351679",
+      "article_published_at": "2027-01-01T12:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "e8ce9177e6eb90d9",
+      "event_group_key": "0785ad74fe0baeed",
+      "priority": "一般",
+      "participation_scope": "日本からの視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351679"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "baca4fd6e66241c5ae3a",
+      "source": "Yahoo!エンタメ",
+      "title": "柴咲コウがFC限定イベント「BIRTHDAY PARTY 2027『環-meguru-』」を全国3都市で開催(音楽ナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/ce850bd720c78adae1a8339dfe0177f4535f4611?source=rss",
+      "article_published_at": "2027-01-02T05:49:10+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "bdc225b5446f3806",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -394,7 +394,34 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/f3791cce0bd90dac571514a6d57ebd48dbe0bee3?source=rss"
+        "https://news.yahoo.co.jp/articles/ce850bd720c78adae1a8339dfe0177f4535f4611?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "39b03215757f86b9c46b",
+      "source": "Yahoo!スポーツ",
+      "title": "山上り5区で急失速した東洋大・林柚杏は「低体温症による全身けいれん」病院搬送も意識あり　大会運営者が発表【箱根駅伝】(中日スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/8a6cdcee69947bb7beb1a0e287ff1c3f49547c4e?source=rss",
+      "article_published_at": "2027-01-02T05:47:08+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "d1f41ffb95762f94",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/8a6cdcee69947bb7beb1a0e287ff1c3f49547c4e?source=rss"
       ],
       "article_count": 1
     },
@@ -426,6 +453,168 @@
       "article_count": 1
     },
     {
+      "id": "1ada60428c58f8c791c4",
+      "source": "SPICE",
+      "title": "HIKAGE × Prompts × See You Smile、東名阪チケット無料ツアー『P.H.S』開催",
+      "url": "https://spice.eplus.jp/articles/351680",
+      "article_published_at": "2027-01-01T07:18:45+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "13b3a27d6b9b0183",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351680"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "7315caef76810d491e9d",
+      "source": "Yahoo!エンタメ",
+      "title": "明日Eテレで放送「NHKニューイヤーオペラコンサート2027」、「白鳥の湖」の特別ステージ披露(ステージナタリー)",
+      "url": "https://news.yahoo.co.jp/articles/bdee26209be2b533ea23b964d04fc0e9e4c44527?source=rss",
+      "article_published_at": "2027-01-02T05:34:11+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "c368714ecc2b642c",
+      "priority": "一般",
+      "participation_scope": "日本からの視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/bdee26209be2b533ea23b964d04fc0e9e4c44527?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "cc1ab571c3fd08c697b3",
+      "source": "Yahoo!スポーツ",
+      "title": "【高校サッカー】ＡＩＥ国際指揮官に異例のイエローカード　ベンチ飛び出しピッチに接近…ファウル判定巡り(スポーツ報知)",
+      "url": "https://news.yahoo.co.jp/articles/a945b9bf0eb2522d6e82b94047736d7294b48d84?source=rss",
+      "article_published_at": "2027-01-02T05:45:17+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "天文・科学の注目候補。日本での観測条件と日時を確認するため",
+      "confirmed": false,
+      "event_group_key": "7c16db34d771b18f",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/a945b9bf0eb2522d6e82b94047736d7294b48d84?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "d5d1c4457c277a3de7ca",
+      "source": "SPICE",
+      "title": "THA BLUE HERB、結成30周年記念公演を日本武道館で開催",
+      "url": "https://spice.eplus.jp/articles/351596",
+      "article_published_at": "2027-01-01T07:00:00+00:00",
+      "event_date": null,
+      "status": "推薦候補",
+      "classification_reason": "主要イベントまたは幅広い関心が見込める題材を含むため",
+      "confirmed": false,
+      "event_group_key": "51a6b278155d131d",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351596"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "9bb9ca25de9e3629870d",
+      "source": "Yahoo!エンタメ",
+      "title": "鈴木愛理、元日ライブで25周年イヤースタート　横浜アリーナ公演も決定「新たな１歩に」(日刊スポーツ)",
+      "url": "https://news.yahoo.co.jp/articles/36a7c3d609c6b6bd8a8e6f21db01deb0f733c14c?source=rss",
+      "article_published_at": "2027-01-02T05:21:11+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "be3a8537e9184313",
+      "priority": "一般",
+      "participation_scope": "関東現地候補",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://news.yahoo.co.jp/articles/36a7c3d609c6b6bd8a8e6f21db01deb0f733c14c?source=rss"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "40aec88b9124295ca081",
+      "source": "SPICE",
+      "title": "ぶいすぽっ!、初となる全国キャラバンを通じ過去最大のステージ GMOアリーナさいたま『ぶいすぽっ!フェス 2027』開催決定",
+      "url": "https://spice.eplus.jp/articles/351678",
+      "article_published_at": "2027-01-01T04:30:00+00:00",
+      "event_date": null,
+      "status": "要確認",
+      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
+      "confirmed": false,
+      "event_group_key": "e386a27846202a2b",
+      "priority": "一般",
+      "participation_scope": "関東現地候補",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351678"
+      ],
+      "article_count": 1
+    },
+    {
       "id": "9e73bf89647962008e96",
       "source": "SPICE",
       "title": "20周年の福岡・野外音楽フェス『CIRCLE '27』開催決定、第1弾発表で青葉市子、大貫妙子、小袋成彬、Cornelius、カクバリズム25周年スペシャルら9組",
@@ -453,16 +642,43 @@
       "article_count": 1
     },
     {
-      "id": "54c0bacbbcfd7e3e616e",
-      "source": "Yahoo!スポーツ",
-      "title": "1軍出場なしで退団も…元鷹160km右腕ロドリゲスが新天地へ　WLで再起、メキシコ球団と契約(Full-Count)",
-      "url": "https://news.yahoo.co.jp/articles/e5c16503e0a50c492bc1a7aac87b95b7592f68f8?source=rss",
-      "article_published_at": "2027-01-01T06:01:54+00:00",
+      "id": "e9d1d6e089c376fab0a7",
+      "source": "SPICE",
+      "title": "2.5次元アイドルグループ\"クロノヴァ\"、大阪・東京でライブツアー『Chrono Reverse Live Tour FRONTIEЯ』開催決定",
+      "url": "https://spice.eplus.jp/articles/351677",
+      "article_published_at": "2027-01-01T03:00:00+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "コアファン向けの2.5次元・若者向け舞台のため",
+      "confirmed": false,
+      "event_group_key": "9771c58d05f4a2e0",
+      "priority": "一般",
+      "participation_scope": "関東現地候補",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351677"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "b850df9991349c891e03",
+      "source": "SPICE",
+      "title": "ACIDMANが主催するロックフェス『SAITAMA ROCK FESTIVAL SAI 2027』　5年ぶり3度目の開催が決定",
+      "url": "https://spice.eplus.jp/articles/351667",
+      "article_published_at": "2027-01-01T03:00:00+00:00",
       "event_date": null,
       "status": "要確認",
       "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
       "confirmed": false,
-      "event_group_key": "14e4d6d90398117f",
+      "event_group_key": "0afe1dc9fc0ac7a3",
       "priority": "一般",
       "participation_scope": "開催地・視聴方法を要確認",
       "verification": {
@@ -475,7 +691,34 @@
         "viewing_method": null
       },
       "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/e5c16503e0a50c492bc1a7aac87b95b7592f68f8?source=rss"
+        "https://spice.eplus.jp/articles/351667"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "1e03f5a97083c9823e45",
+      "source": "SPICE",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアー開催決定",
+      "url": "https://spice.eplus.jp/articles/351630",
+      "article_published_at": "2027-01-01T03:00:00+00:00",
+      "event_date": null,
+      "status": "対象外",
+      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
+      "confirmed": false,
+      "event_group_key": "cd19441cf507a8af",
+      "priority": "一般",
+      "participation_scope": "開催地・視聴方法を要確認",
+      "verification": {
+        "status": "unverified",
+        "official_url": null,
+        "event_date": null,
+        "start_time": null,
+        "end_time": null,
+        "location": null,
+        "viewing_method": null
+      },
+      "related_article_urls": [
+        "https://spice.eplus.jp/articles/351630"
       ],
       "article_count": 1
     },
@@ -503,303 +746,6 @@
       },
       "related_article_urls": [
         "https://spice.eplus.jp/articles/351676"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "746ced394aaea678ea73",
-      "source": "Yahoo!スポーツ",
-      "title": "64歳で高校サッカー初参戦…就任1年目の元日本代表MF率いる明桜が初の全国2勝、選手の個性活かす分析で日大藤沢6-1撃破「秋田にこんなサッカーをするチームがあると知ってもらいたい」(ゲキサカ)",
-      "url": "https://news.yahoo.co.jp/articles/a0ef762a71936a4c3cfb97fff9f9c3b7ddcf650d?source=rss",
-      "article_published_at": "2027-01-01T06:00:02+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "スポーツの注目候補。試合日程と国内の視聴方法を確認するため",
-      "confirmed": false,
-      "event_group_key": "3ee01695c76a044d",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/a0ef762a71936a4c3cfb97fff9f9c3b7ddcf650d?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "fad2c827e8eb6931626e",
-      "source": "SPICE",
-      "title": "香川の野外フェス『MONSTER baSH 2027』開催決定",
-      "url": "https://spice.eplus.jp/articles/351673",
-      "article_published_at": "2027-01-01T02:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "b4545595dd210c9f",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351673"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "98c107b9cf50b615b002",
-      "source": "Yahoo!スポーツ",
-      "title": "2027年シーズン開幕！渾身の逆転勝ちで今季の白星第1号はプリシュミッチに＜テニス＞(tennis365.net)",
-      "url": "https://news.yahoo.co.jp/articles/ffbd0e1bde2211d467dbcf95f6669bc54bfc0f99?source=rss",
-      "article_published_at": "2027-01-01T06:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "451f47be2d11bc8b",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/ffbd0e1bde2211d467dbcf95f6669bc54bfc0f99?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "04c950a2fe866ef07d5d",
-      "source": "SPICE",
-      "title": "ミュージカル『刀剣乱舞』新作公演の上演が決定　歌仙兼定役の立石俊樹など出演者＆公演詳細なども公開",
-      "url": "https://spice.eplus.jp/articles/351626",
-      "article_published_at": "2027-01-01T02:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "コアファン向けの2.5次元・若者向け舞台のため",
-      "confirmed": false,
-      "event_group_key": "4220923658a0517a",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351626"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "77c85f84d8d9747adf81",
-      "source": "Yahoo!スポーツ",
-      "title": "今夏加入も出場は“460分”のみ……　出番限られるトッテナムDFにわずか半年で退団の可能性、多くのクラブが注目か(theWORLD（ザ・ワールドWeb）)",
-      "url": "https://news.yahoo.co.jp/articles/cdcc88799eea31cc98154587a5b02412d32bcd3f?source=rss",
-      "article_published_at": "2027-01-01T06:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "3dfa26d9c0389949",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/cdcc88799eea31cc98154587a5b02412d32bcd3f?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "8afae727bbefe1feabf7",
-      "source": "SPICE",
-      "title": "ヴァイオリニスト石田泰尚が率いる「石田組」　27年全国ツアーのスケジュールを発表＆中川晃教との特別公演も決定",
-      "url": "https://spice.eplus.jp/articles/351672",
-      "article_published_at": "2027-01-01T01:22:59+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "a4d90812ffa28b94",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351672"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "3310969c5d37a51d2893",
-      "source": "Yahoo!スポーツ",
-      "title": "全国選抜大会覇者の東福岡、21大会連続で8強進出　6トライを奪って報徳学園に44―0で快勝【全国高校ラグビー大会】(西スポWEB OTTO!)",
-      "url": "https://news.yahoo.co.jp/articles/6b1c01422cb1e6127644151eebb5108bc52adf61?source=rss",
-      "article_published_at": "2027-01-01T05:57:15+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "d6b2752a25c42f62",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://news.yahoo.co.jp/articles/6b1c01422cb1e6127644151eebb5108bc52adf61?source=rss"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c2fef507f198e90eea9c",
-      "source": "SPICE",
-      "title": "安全地帯、デビュー45周年を記念した全国アリーナツアーの開催が決定",
-      "url": "https://spice.eplus.jp/articles/351661",
-      "article_published_at": "2026-12-31T21:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "edfecc89af379c9d",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351661"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "bc2d552fdf7eb46bd54a",
-      "source": "SPICE",
-      "title": "『フジロック』30回目の開催を正式発表、「30回目のフジロックも、皆さんと一緒に創り上げていきたい」",
-      "url": "https://spice.eplus.jp/articles/351624",
-      "article_published_at": "2026-12-31T15:01:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "3cd81d14f41aa209",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351624"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "7d2e71f2fa5e3f7b6bef",
-      "source": "SPICE",
-      "title": "『OSAKA GIGANTIC MUSIC FESTIVAL 2027』大阪・舞洲スポーツアイランドで開催決定",
-      "url": "https://spice.eplus.jp/articles/351669",
-      "article_published_at": "2026-12-31T15:00:00+00:00",
-      "event_date": null,
-      "status": "要確認",
-      "classification_reason": "イベントの可能性はあるが、知名度・開催条件の追加確認が必要なため",
-      "confirmed": false,
-      "event_group_key": "6199122c477ddbcd",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351669"
-      ],
-      "article_count": 1
-    },
-    {
-      "id": "c03f3a3575ea8fa80aa0",
-      "source": "SPICE",
-      "title": "伝説のEMOバンド・LOCAL SOUND STYLE、1stアルバム『Doing It For The Kids』リリース20周年を記念したアルバム再現ワンマン開催",
-      "url": "https://spice.eplus.jp/articles/351670",
-      "article_published_at": "2026-12-31T15:00:00+00:00",
-      "event_date": null,
-      "status": "対象外",
-      "classification_reason": "通常のライブ・ツアー告知で、推薦基準の主要イベントに該当しないため",
-      "confirmed": false,
-      "event_group_key": "6352becc486c6ee6",
-      "priority": "一般",
-      "participation_scope": "開催地・視聴方法を要確認",
-      "verification": {
-        "status": "unverified",
-        "official_url": null,
-        "event_date": null,
-        "start_time": null,
-        "end_time": null,
-        "location": null,
-        "viewing_method": null
-      },
-      "related_article_urls": [
-        "https://spice.eplus.jp/articles/351670"
       ],
       "article_count": 1
     }
